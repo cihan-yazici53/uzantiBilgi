@@ -3,6 +3,8 @@ import sys, json
 sys.path.insert(0, 'addon/globalPlugins/uzantiBilgi')
 from lookup import catalog, search, normalize
 data=catalog()
+additions=set(json.loads(Path('addon/globalPlugins/uzantiBilgi/extra.json').read_text('utf8'))['types'])|{'qoi'}
+assert len(data)==2929 and sum(map(len,data.values()))==3191
 base=json.loads(Path('sources/original.json').read_text('utf8'))
 assert len(base)==551
 for ext,*row in base:
@@ -68,7 +70,7 @@ for locale in LOCALES:
         result=search('file.'+key,code)
         assert result.startswith(ui['ext']) and ui['safety'] in result,(locale,key)
         assert all(all(x.strip() and x in result for x in row) for row in entries),(locale,key)
-        if translation(code):
+        if translation(code) and key not in additions:
             for name,kind,detail,app,source in english[key]:
                 assert detail in translation(code)['details'] or source=='GitHub Linguist',(locale,key,detail)
         total+=1

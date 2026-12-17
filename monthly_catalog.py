@@ -86,6 +86,9 @@ def discover(raw,known):
     for tag,row in mime.items():
         tag=tag.lower()
         if row.get('source')!='iana':continue
+        if tag=='application/octet-stream':
+            skipped.update(e for e in row.get('extensions',[]) if e not in known)
+            continue
         if tag not in valid:
             skipped.update(e for e in row.get('extensions',[]) if e not in known)
             continue

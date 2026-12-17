@@ -16,14 +16,13 @@ else:
     from strings import SUPPORTED
 
 PREFIX = b"uzantiBilgi.catalog.v1:"
-BUNDLED = 1
+BUNDLED = 3
 WEEK = 7 * 86400
 LIMIT = 32 * 1024 * 1024
 HEADER_LIMIT = 1024
-# Local beta: no automatic or manual Internet access until explicitly published.
-ONLINE = False
-HOST = "https://raw.githubusercontent.com/cihan-yazici53/uzantiBilgi-katalog/main/"
-ISSUES = "https://github.com/cihan-yazici53/uzantiBilgi-katalog/issues/new"
+ONLINE = True
+HOST = "https://raw.githubusercontent.com/cihan-yazici53/uzantiBilgi/main/local-catalog/"
+ISSUES = "https://github.com/cihan-yazici53/uzantiBilgi/issues/new"
 
 def verify_header(header):
     from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
@@ -53,7 +52,7 @@ def parse(blob, lang):
         if z.getinfo(name).file_size>16*1024*1024:
             raise ValueError("Oversize")
         data=json.loads(z.read(name).decode("utf8"))
-    if not isinstance(data,dict) or not 2421<=len(data)<=60000:
+    if not isinstance(data,dict) or not 2929<=len(data)<=60000:
         raise ValueError("Incomplete catalog")
     for ext,rows in data.items():
         if not re.fullmatch(r'[a-z0-9_+.\-]{1,100}',ext) or not isinstance(rows,list) or not 1<=len(rows)<=64:
@@ -112,6 +111,10 @@ class Store:
                 if not all(type(cfg[k]) is int and 0<=cfg[k]<2**40 for k in ('current','previous','checked')) or type(cfg['weekly']) is not bool:
                     raise ValueError()
                 self.state.update({k:cfg[k] for k in self.state})
+                if self.state['current'] <= BUNDLED:
+                    self.state.update(current=BUNDLED,previous=0)
+                elif self.state['previous'] and self.state['previous'] < BUNDLED:
+                    self.state['previous']=BUNDLED
                 self.data=self.load(self.state['current'])
             except Exception:
                 self.recovered=True
@@ -145,6 +148,9 @@ class Store:
         self.state=new
 
     def install(self,blob):
+        header=blob.split(b"\n",1)[0]
+        if verify_header(header)["version"] < BUNDLED:
+            return "older"
         version,data=parse(blob,self.lang)
         current=self.state['current']
         if version<=current:

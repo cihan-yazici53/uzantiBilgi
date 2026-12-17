@@ -23,10 +23,12 @@ class Manager:
         self.busy = False
         self.timer = None
         self.labels = json.loads(Path(__file__).with_name("updates-ui.json").read_text("utf8"))[LANG]
+        self.labels["local"] = self.labels["suggest"] + " (.txt)…"
+        self.labels["suggest"] += " (GitHub)…"
         self.menu.AppendSeparator()
         self.actions = {}
         for key, fn in (("info",self.info),("import",self.pick),("rollback",self.rollback),
-                        ("check",self.check),("weekly",self.weekly),("suggest",self.suggest)):
+                        ("check",self.check),("weekly",self.weekly),("suggest",self.suggest),("local",self.local)):
             if key in ("check", "suggest"):
                 self.menu.AppendSeparator()
             kind = wx.ITEM_CHECK if key == "weekly" else wx.ITEM_NORMAL
@@ -116,7 +118,9 @@ class Manager:
         last=datetime.datetime.fromtimestamp(s['checked']).strftime("%Y-%m-%d %H:%M") if s['checked'] else self.labels['never']
         lines=[self.labels[k]+": "+str(value) for k,value in (
             ("version",s['current']),("extensions",len(rows)),("entries",sum(map(len,rows.values()))),("last",last))]
-        if not updates.ONLINE:
+        if updates.ONLINE:
+            lines.append(self.labels["privacy"])
+        else:
             lines.extend([self.labels['offline'],self.labels['manual']])
         gui.messageBox("\n".join(lines),self.labels['info'],wx.OK|wx.ICON_INFORMATION)
 
@@ -137,19 +141,19 @@ class Manager:
             self.worker(self.store.rollback)
 
     def suggest(self,event):
-        if updates.ONLINE:
-            if self.confirm("confirm"):
-                webbrowser.open(updates.ISSUES)
-            return
+        if updates.ONLINE and self.confirm("confirm"):
+            webbrowser.open(updates.ISSUES)
+
+    def local(self,event):
         gui.mainFrame.prePopup()
         try:
-            with wx.TextEntryDialog(gui.mainFrame,self.labels["extensions"],self.labels["suggest"]) as dlg:
+            with wx.TextEntryDialog(gui.mainFrame,self.labels["extensions"],self.labels["local"]) as dlg:
                 if dlg.ShowModal()!=wx.ID_OK:
                     return
                 text=dlg.GetValue().strip()[:128]
             if not text:
                 return
-            with wx.FileDialog(gui.mainFrame,self.labels["suggest"],defaultFile="uzantiBilgi.txt",
+            with wx.FileDialog(gui.mainFrame,self.labels["local"],defaultFile="uzantiBilgi.txt",
                                wildcard="*.txt|*.txt", style=wx.FD_SAVE|wx.FD_OVERWRITE_PROMPT) as dlg:
                 if dlg.ShowModal()==wx.ID_OK:
                     Path(dlg.GetPath()).write_text(text+"\n",encoding="utf8")

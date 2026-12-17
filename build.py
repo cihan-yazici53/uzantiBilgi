@@ -5,7 +5,7 @@ import ast
 import shutil
 import tests
 root=Path('addon')
-target=Path('uzantiBilgi-0.4.1.nvda-addon')
+target=Path('uzantiBilgi-0.5.0.nvda-addon')
 with ZipFile(target,'w',ZIP_DEFLATED) as z:
     for file in sorted(root.rglob('*')):
         if file.is_file() and file.suffix in {'.ini','.py','.html','.json','.txt'}:

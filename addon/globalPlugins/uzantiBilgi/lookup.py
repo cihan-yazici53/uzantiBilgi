@@ -37,6 +37,14 @@ def catalog(code="tr"):
             kind = pack["types"].get(kind, kind)
             app = pack["apps"].get(app, app)
         data.setdefault(ext, []).append((name, kind, detail, app, source))
+    additions = json.loads(Path(__file__).with_name("extra.json").read_text("utf8"))
+    data["qoi"] = [tuple(row) for row in additions["qoi"][lang]]
+    templates = ("tar.gz","png","glb","mp4","txt","wav","eml","xml","json","zip")
+    for ext, (mime, index) in additions["types"].items():
+        kind = data[templates[index]][0][1]
+        app = "Visual Studio Code, Notepad++" if index == 7 else data["tar.gz"][0][3]
+        detail = additions["phrases"][lang][index] + " MIME: " + mime
+        data[ext] = [(mime, kind, detail, app, "mime-db / IANA")]
     return data
 
 def normalize(value, code="tr"):
