@@ -1,7 +1,7 @@
 ﻿Uzantı Bilgi — Aylık katalog incelemesi
-17.12.2026 20:33
+17.12.2026 23:34
 İmzalı yerel katalog 2 sürümünde 2422 uzantı var.
-İlk kez görülen aday sayısı 519. Bu ay kaynak eşleştirmesi değişen aday sayısı 0.
+İlk kez görülen aday sayısı 0. Bu ay kaynak eşleştirmesi değişen aday sayısı 0.
 Toplu inceleme için 519 uzantı ve 521 anlam hazırlandı.
 Bunların 2 tanesi birden çok anlam içeriyor. Onaylanırsa toplam 2941 uzantı olacak.
 Bu taramada doğrulanamayan 0 uzantı ve kaynağı değişen 0 eski aday paketin dışında tutuldu.
@@ -11,7 +11,7 @@ Paket inceleme içindir. İmzalanmadı, kurulmadı veya yayımlanmadı.
 Aday içerik SHA-256 1dc62846e4c2af4a0fb346f176cb825f65d09d1d26f49be9f40f5a5db7fc62dc
 
 Yeni adaylar
-1km, 210, 3dml, ac, acc, acu, acutc, age, ahead, ait, ami, aml, amlx, appcache, apr, aso, atc, atomcat, atomdeleted, atomsvc, atx, avci, avcs, azf, azs, azv, b16, bary, bdo, bed, bh2, bmi, bmml, book, box, bpk, btf, btif, buffer, c11amc, c11amz, c4d, c4f, c4g, c4p, c4u, cap, cdbcmsg, cdfx, cdkey, cdmia, cdmic, cdmid, cdmio, cdmiq, cdxml, cdy, cii, cla, cld, clkk, clkp, clkt, clkw, clkx, cmc, crl, cryptonote, csp, curl, cww, daf, dataless, davmount, dcmp, dd2, ddd, ddf, deploy, dfac, dis, disposition-notification, dist, distz, dms, dna, dp, dpg, dpx, dra, drle, dssc, dump, dvb, dwd, dwf, dxp, ecelp4800, ecelp7470, ecelp9600, edm, edx, efif, ei6, elc, emma, emotionml, eol, es3, esa, esf, et3, exi, exp, ext, ez2, ez3, facti, fcdt, fcs, fdf, fdt, fe_launch, fg5, flo, flx, fly, fpx, frame, fsc, ftc, fvt, fxp, fxpl, fzs, g2w, g3w, gac, gdl, gex, ggb, ggs, ggt, ghf, gim, gph, gqf, gqs, gram, gre, grv, gtm, gtw, gxt, h261, h263, h264, hal, hbci, heics, heifs, hej2, held, hpid, hps, htke, hvd, hvp, hvs, i2g, ifb, ifm, igl, igm, igx, iif, imp, ims, in, inkml, iota, ipfix, ipk, irm, irp, its, ivp, ivu, jaii, jais, jam, jhc, jisp, jls, jlt, joda, jpgv, jph, jt, jxr, jxra, jxrs, jxs, jxsc, jxsi, jxss, kbl, kia, kne, knp, ktr, ktz, lasxml, lbd, lbe, les, lgr, link66, list, lostxml, lrm, lvp, m1v, m21, m2a, m2v, m3a, m4p, m4s, mads, maei, mag, maker, mar, mathml, mb, mbk, mc1, mcd, mesh, mets, mfm, mft, mgz, mime, mmr, mods, mp21, mp2a, mp4a, mp4s, mp4v, mpd, mpf, mpg4, mpkg, mpm, mpn, mpt, mpy, mqy, mrcx, mscml, mseed, mseq, msf, msh, msl, msm, msty, mus, musd, mvt, mwf, mxs, n3, ngdat, nitf, nlu, nml, nnd, nns, nnw, npx, nq, nsf, nt, ntf, oa2, oa3, oas, obgx, odft, ogex, osf, osfpvg, oti, p21, p7s, paw, pbd, pcap, pclxl, pfr, pki, plc, plf, portpkg, ppd, pre, provx, psb, pskcxml, pti, ptid, pvb, pya, pyox, pyv, qam, qbo, qfx, qps, qwd, qwt, qxb, qxd, qxl, qxt, rapd, rcprofile, rdz, relo, rep, rif, rip, rlc, rld, roa, rp9, rpss, rpst, rsat, rsheet, rtx, rusd, saf, sbml, scq, scs, sdkd, sdkm, see, seed, sema, semd, semf, senmlx, sensmlx, setpay, setreg, sfd-hdstx, sfs, shex, shf, shtml, silo, skd, skm, skt, slt, sm, smzip, spdx, spf, spot, spp, spq, sse, ssf, ssml, stf, stk, stpnc, stpx, stpxz, stpz, str, sus, susp, svc, svd, swi, swidtag, systemverify, t38, taglet, tao, tap, tcap, teacher, tei, teicorpus, text, tfi, tfx, thmx, tmo, tpt, tra, tsd, ttml, twd, twds, txd, txf, u3d, u8dsn, u8hdr, u8mdn, u8msg, ufd, ufdl, umj, unityweb, uo, uoml, uri, uris, urls, usda, utz, uva, uvd, uvf, uvg, uvh, uvi, uvm, uvp, uvs, uvt, uvu, uvv, uvva, uvvd, uvvf, uvvg, uvvh, uvvi, uvvm, uvvp, uvvs, uvvt, uvvu, uvvv, uvvx, uvvz, uvx, uvz, vcard, vcg, vcx, vds, vec, vis, vsf, vtf, vtu, vtx, wadl, wbs, wbxml, wg, wgt, wif, wmlc, wmlsc, wqd, wspolicy, wtb, x3db, x3dv, x3dz, x_b, x_t, xav, xbd, xca, xcs, xdcf, xdf, xdm, xdp, xdssc, xdw, xel, xenc, xer, xfdf, xfdl, xhtm, xhvml, xif, xns, xo, xop, xpr, xpw, xpx, xsf, xsm, xvm, xvml, yin, zaz, zir, zirz, zmm
+Yok
 
 Birden fazla olası anlam
 ac, mpg4
