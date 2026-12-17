@@ -1,0 +1,3859 @@
+[
+ [
+  "txt",
+  "Text file (plain text)",
+  "Metin",
+  "Hiçbir biçimlendirme (kalın, italik, yazı tipi vb.) içermeyen düz metin dosyası. Yalnızca karakterleri saklar.",
+  "Not Defteri, Notepad++, Visual Studio Code, WordPad, Microsoft Word, LibreOffice Writer, tüm web tarayıcıları, TextEdit (Mac), gedit ve nano (Linux)"
+ ],
+ [
+  "rtf",
+  "Rich Text Format",
+  "Belge",
+  "Kalın, italik, renk, yazı tipi gibi temel biçimlendirmeyi destekleyen, farklı programlar arasında taşınabilir metin biçimi.",
+  "WordPad, Microsoft Word, LibreOffice Writer, TextEdit (Mac), Google Dokümanlar"
+ ],
+ [
+  "doc",
+  "Document (Microsoft Word 97-2003 binary document)",
+  "Belge",
+  "Word 97 ile 2003 sürümlerinin kullandığı eski ikili belge biçimi. Makro virüsleri taşıyabildiği için dikkatli açılmalıdır.",
+  "Microsoft Word, LibreOffice Writer, WPS Office, Google Dokümanlar, WordPad (sınırlı)"
+ ],
+ [
+  "docx",
+  "Document, Office Open XML (Word document)",
+  "Belge",
+  "Word 2007 ve sonrasının varsayılan belge biçimi. Aslında ZIP ile sıkıştırılmış XML dosyalarından oluşur. Sondaki x, XML harfini temsil eder.",
+  "Microsoft Word, LibreOffice Writer, WPS Office, Google Dokümanlar, Apple Pages, WordPad (sınırlı)"
+ ],
+ [
+  "docm",
+  "Word Macro-Enabled Document",
+  "Belge",
+  "Makro içerebilen Word belgesi. Makrolar zararlı olabileceğinden kaynağı bilinmeyen dosyalarda makroları çalıştırmayın.",
+  "Microsoft Word, LibreOffice Writer (makrolar sınırlı)"
+ ],
+ [
+  "dot",
+  "Document Template (Word 97-2003)",
+  "Belge",
+  "Word 97-2003 şablonu. Yeni belgelerin başlangıç düzenini ve stillerini saklar.",
+  "Microsoft Word, LibreOffice Writer"
+ ],
+ [
+  "dotx",
+  "Word Template, Office Open XML",
+  "Belge",
+  "Word 2007 ve sonrası için makrosuz belge şablonu.",
+  "Microsoft Word, LibreOffice Writer"
+ ],
+ [
+  "dotm",
+  "Word Macro-Enabled Template",
+  "Belge",
+  "Makro içerebilen Word şablonu.",
+  "Microsoft Word"
+ ],
+ [
+  "odt",
+  "OpenDocument Text",
+  "Belge",
+  "OpenDocument standardındaki açık metin belgesi biçimi. LibreOffice ve OpenOffice'in varsayılan belge türüdür.",
+  "LibreOffice Writer, Apache OpenOffice Writer, Microsoft Word, Google Dokümanlar, WPS Office"
+ ],
+ [
+  "ott",
+  "OpenDocument Text Template",
+  "Belge",
+  "OpenDocument metin belgeleri için şablon dosyası.",
+  "LibreOffice Writer, Apache OpenOffice Writer"
+ ],
+ [
+  "pdf",
+  "Portable Document Format",
+  "Belge",
+  "Adobe tarafından geliştirilen, her cihazda ve programda aynı görünen taşınabilir belge biçimi. Metin, resim ve yazı tiplerini içine gömer.",
+  "Adobe Acrobat Reader, Microsoft Edge, Google Chrome, Firefox, Foxit Reader, SumatraPDF, Microsoft Word, LibreOffice Draw"
+ ],
+ [
+  "xps",
+  "XML Paper Specification",
+  "Belge",
+  "Microsoft'un PDF'e benzer sabit düzenli belge biçimi. Yazdırma ve arşivleme için tasarlanmıştır.",
+  "Windows XPS Görüntüleyicisi, Microsoft Edge (eski sürümler), SumatraPDF, Okular"
+ ],
+ [
+  "oxps",
+  "Open XML Paper Specification",
+  "Belge",
+  "XPS biçiminin Open Packaging Conventions kullanan standartlaştırılmış sürümü.",
+  "Windows XPS Görüntüleyicisi, SumatraPDF, Okular"
+ ],
+ [
+  "md",
+  "Markdown",
+  "Metin",
+  "Başlık, liste, bağlantı gibi biçimleri basit işaretlerle yazmaya yarayan hafif işaretleme dili. Programcılar ve not tutanlar yaygın kullanır.",
+  "Visual Studio Code, Notepad++, Obsidian, Typora, Not Defteri, GitHub"
+ ],
+ [
+  "markdown",
+  "Markdown",
+  "Metin",
+  "md uzantısının uzun hali. Markdown biçimli metin dosyası.",
+  "Visual Studio Code, Notepad++, Obsidian, Typora, Not Defteri"
+ ],
+ [
+  "tex",
+  "TeX / LaTeX source document",
+  "Belge",
+  "Bilimsel ve matematiksel belgeler hazırlamak için kullanılan LaTeX kaynak dosyası. Derlenince PDF üretilir.",
+  "TeXstudio, TeXworks, Overleaf (web), MiKTeX ve TeX Live ile birlikte herhangi bir metin düzenleyici"
+ ],
+ [
+  "bib",
+  "Bibliography (BibTeX database)",
+  "Belge",
+  "LaTeX için kaynakça kayıtlarını tutan BibTeX veritabanı.",
+  "JabRef, Zotero, TeXstudio, herhangi bir metin düzenleyici"
+ ],
+ [
+  "log",
+  "Log file",
+  "Metin",
+  "Programların ve sistemlerin olay kayıtlarını düz metin olarak tuttuğu günlük dosyası.",
+  "Not Defteri, Notepad++, Visual Studio Code, baretail, less (Linux)"
+ ],
+ [
+  "wps",
+  "Works Word Processor document (also WPS Writer)",
+  "Belge",
+  "Eski Microsoft Works kelime işlemci belgesi. WPS Office Writer da aynı uzantıyı kullanabilir.",
+  "Microsoft Word (eski sürümler dönüştürerek), LibreOffice Writer, WPS Office"
+ ],
+ [
+  "wpd",
+  "WordPerfect Document",
+  "Belge",
+  "Corel WordPerfect kelime işlemcisinin belge biçimi.",
+  "Corel WordPerfect, LibreOffice Writer"
+ ],
+ [
+  "pages",
+  "Pages document (Apple)",
+  "Belge",
+  "Apple Pages uygulamasının belge biçimi.",
+  "Apple Pages (Mac, iPhone, iPad), iCloud Pages. Windows'ta dosyayı ZIP olarak açıp önizleme alınabilir."
+ ],
+ [
+  "epub",
+  "Electronic Publication",
+  "E-kitap",
+  "Açık standartlı elektronik kitap biçimi. Metin akışı ekran boyutuna göre uyum sağlar. Kindle dışındaki çoğu okuyucuda kullanılır.",
+  "Calibre, Adobe Digital Editions, Thorium Reader, Apple Books, Google Play Kitaplar, Dolphin EasyReader, Voice Dream Reader (iOS/Android)"
+ ],
+ [
+  "mobi",
+  "Mobipocket",
+  "E-kitap",
+  "Mobipocket firmasının e-kitap biçimi. Eski Kindle cihazlarında kullanılırdı.",
+  "Calibre, Kindle cihazları ve uygulaması, FBReader"
+ ],
+ [
+  "azw",
+  "Amazon Kindle eBook format (AZW; no published expansion)",
+  "E-kitap",
+  "Amazon Kindle'ın kendi e-kitap biçimi. DRM korumalı olabilir.",
+  "Kindle cihazları ve uygulamaları, Calibre"
+ ],
+ [
+  "azw3",
+  "Amazon Kindle Format 8 (KF8)",
+  "E-kitap",
+  "Kindle Format 8. Mobi'nin geliştirilmiş, HTML5 ve CSS destekli halidir.",
+  "Kindle cihazları ve uygulamaları, Calibre"
+ ],
+ [
+  "fb2",
+  "FictionBook 2",
+  "E-kitap",
+  "XML tabanlı, özellikle Rusya'da yaygın açık e-kitap biçimi.",
+  "FBReader, Calibre, Sumatra PDF, Cool Reader"
+ ],
+ [
+  "djvu",
+  "DjVu (pronounced déjà vu)",
+  "E-kitap",
+  "Taranmış belge ve kitapları PDF'ten çok daha küçük boyutta saklamak için geliştirilmiş biçim.",
+  "DjVuLibre, SumatraPDF, Okular, STDU Viewer"
+ ],
+ [
+  "cbz",
+  "Comic Book Zip",
+  "E-kitap",
+  "ZIP içine sıralı resim dosyaları konularak yapılan çizgi roman arşivi.",
+  "CDisplayEx, YACReader, Calibre, SumatraPDF"
+ ],
+ [
+  "cbr",
+  "Comic Book RAR",
+  "E-kitap",
+  "RAR içine sıralı resim dosyaları konularak yapılan çizgi roman arşivi.",
+  "CDisplayEx, YACReader, Calibre, SumatraPDF"
+ ],
+ [
+  "chm",
+  "Compiled HTML Help",
+  "Yardım",
+  "HTML sayfalarını dizin ve arama ile tek dosyada toplayan Microsoft yardım biçimi.",
+  "Windows HTML Yardım (hh.exe), SumatraPDF, 7-Zip ile içi açılabilir. İnternetten indirilen dosyalarda Özellikler üzerinden Engeli Kaldır gerekebilir."
+ ],
+ [
+  "hlp",
+  "Help file (WinHelp)",
+  "Yardım",
+  "Windows 95 - XP döneminin yardım dosyası. Windows Vista'dan itibaren varsayılan olarak desteklenmez.",
+  "WinHelp (WinHlp32.exe) ayrıca kurulursa, bazı çevirici araçlar"
+ ],
+ [
+  "pub",
+  "Publisher document",
+  "Belge",
+  "Microsoft Publisher ile hazırlanan broşür, kartvizit gibi yayın düzeni belgesi.",
+  "Microsoft Publisher, LibreOffice Draw (sınırlı)"
+ ],
+ [
+  "vsd",
+  "Visio Drawing",
+  "Belge",
+  "Microsoft Visio'nun eski ikili çizim biçimi. Akış şemaları ve diyagramlar için.",
+  "Microsoft Visio, LibreOffice Draw"
+ ],
+ [
+  "vsdx",
+  "Visio Drawing XML",
+  "Belge",
+  "Microsoft Visio'nun XML tabanlı güncel çizim biçimi.",
+  "Microsoft Visio, LibreOffice Draw, Visio Web"
+ ],
+ [
+  "one",
+  "OneNote section",
+  "Belge",
+  "Microsoft OneNote not defteri bölümü.",
+  "Microsoft OneNote"
+ ],
+ [
+  "mpp",
+  "Microsoft Project Plan",
+  "Belge",
+  "Microsoft Project proje planlama dosyası.",
+  "Microsoft Project, ProjectLibre, LibreOffice (sınırlı)"
+ ],
+ [
+  "msg",
+  "Message (Outlook item)",
+  "E-posta",
+  "Microsoft Outlook'un tek bir e-posta, takvim ya da kişi öğesini sakladığı dosya.",
+  "Microsoft Outlook, MSG Viewer araçları"
+ ],
+ [
+  "eml",
+  "Electronic Mail message",
+  "E-posta",
+  "Standart (RFC 5322) tek e-posta iletisi. Üstbilgi ve ekleri metin olarak saklar.",
+  "Outlook, Windows Posta, Thunderbird, Apple Mail, Not Defteri (ham içerik)"
+ ],
+ [
+  "emlx",
+  "Apple Mail message",
+  "E-posta",
+  "Apple Mail uygulamasının tek e-posta dosyası.",
+  "Apple Mail, metin düzenleyiciler"
+ ],
+ [
+  "mbox",
+  "Mailbox",
+  "E-posta",
+  "Birçok e-postanın arka arkaya tek metin dosyasında saklandığı posta kutusu biçimi.",
+  "Thunderbird, Apple Mail, mutt, Evolution"
+ ],
+ [
+  "pst",
+  "Personal Storage Table",
+  "E-posta",
+  "Outlook'un e-posta, takvim ve kişileri sakladığı kişisel veri dosyası.",
+  "Microsoft Outlook, çeşitli PST görüntüleyiciler"
+ ],
+ [
+  "ost",
+  "Offline Storage Table",
+  "E-posta",
+  "Outlook'un Exchange veya Microsoft 365 hesabını çevrimdışı önbelleğe aldığı dosya.",
+  "Microsoft Outlook (yalnızca kendi hesabıyla)"
+ ],
+ [
+  "mht",
+  "MIME HTML",
+  "Web",
+  "Web sayfasını resimleri ve stilleriyle birlikte tek dosyada saklayan arşiv biçimi.",
+  "Microsoft Edge, Internet Explorer, Chrome (bayrakla), Word"
+ ],
+ [
+  "mhtml",
+  "MIME Encapsulation of Aggregate HTML Documents",
+  "Web",
+  "mht ile aynı biçim. Web sayfasını tek dosyada saklar.",
+  "Microsoft Edge, Chrome, Word"
+ ],
+ [
+  "nfo",
+  "Information file",
+  "Metin",
+  "Yazılım, yayın veya grup hakkında bilgi veren metin dosyası. Çoğunlukla CP437 karakter seti ve ASCII sanat içerir.",
+  "Not Defteri, Notepad++, DAMN NFO Viewer"
+ ],
+ [
+  "srt",
+  "SubRip Text",
+  "Altyazı",
+  "En yaygın düz metin altyazı biçimi. Sıra numarası, zaman aralığı ve metinden oluşur.",
+  "VLC, MPC-HC, MPV, Not Defteri, Subtitle Edit, Aegisub"
+ ],
+ [
+  "sub",
+  "Subtitle (MicroDVD text or VobSub image)",
+  "Altyazı",
+  "Metin (MicroDVD) ya da resim tabanlı (VobSub) altyazı. Yanında idx dosyası varsa VobSub'dır.",
+  "VLC, MPC-HC, Subtitle Edit"
+ ],
+ [
+  "vtt",
+  "Web Video Text Tracks",
+  "Altyazı",
+  "HTML5 video etiketi için standart altyazı biçimi.",
+  "Web tarayıcıları, VLC, Subtitle Edit, Not Defteri"
+ ],
+ [
+  "ass",
+  "Advanced SubStation Alpha",
+  "Altyazı",
+  "Renk, konum, yazı tipi ve efektleri destekleyen gelişmiş altyazı biçimi.",
+  "Aegisub, VLC, MPC-HC, MPV"
+ ],
+ [
+  "ssa",
+  "SubStation Alpha",
+  "Altyazı",
+  "ass biçiminin ilk sürümü. Biçimlendirilebilir altyazı.",
+  "Aegisub, VLC, MPC-HC"
+ ],
+ [
+  "lrc",
+  "LyRiCs file",
+  "Altyazı",
+  "Müzik çalarlarda şarkı sözlerini zamanlayarak gösteren dosya.",
+  "Foobar2000, AIMP, VLC (eklentiyle), Not Defteri"
+ ],
+ [
+  "brf",
+  "Braille Ready Format",
+  "Braille",
+  "Braille ekranlar ve kabartma yazıcılar için hazır, satır uzunluğu ve sayfa ayarlanmış metin biçimi. Karakterler Braille ASCII ile kodlanır.",
+  "Duxbury Braille Translator, Braille kabartma yazıcı yazılımları, Braille ekranlar (NVDA ve JAWS üzerinden), Not Defteri (ham metin olarak)"
+ ],
+ [
+  "ics",
+  "iCalendar (Internet Calendaring and Scheduling)",
+  "Takvim",
+  "Takvim olayı ve toplantı daveti alışverişinde kullanılan standart biçim.",
+  "Outlook, Google Takvim, Apple Takvim, Thunderbird, Windows Takvim"
+ ],
+ [
+  "vcf",
+  "vCard File (Virtual Contact File)",
+  "Kişi",
+  "Kişi adı, telefon ve e-posta gibi bilgileri taşıyan elektronik kartvizit.",
+  "Outlook, Kişiler (Windows), Google Kişiler, iPhone/Android rehber, Thunderbird"
+ ],
+ [
+  "kml",
+  "Keyhole Markup Language",
+  "Harita",
+  "Google Earth ve harita uygulamalarında yer işaretleri ve yollar için XML tabanlı biçim.",
+  "Google Earth, Google Haritalar, QGIS, Not Defteri"
+ ],
+ [
+  "kmz",
+  "Keyhole Markup language Zipped",
+  "Harita",
+  "Sıkıştırılmış KML. Resimlerle birlikte gelebilir.",
+  "Google Earth, QGIS, 7-Zip ile içi açılabilir"
+ ],
+ [
+  "gpx",
+  "GPS Exchange Format",
+  "Harita",
+  "GPS rotalarını, izlerini ve noktalarını saklayan XML biçimi.",
+  "Garmin BaseCamp, Google Earth, QGIS, Strava, Komoot, Not Defteri"
+ ],
+ [
+  "xls",
+  "Excel Spreadsheet (binary workbook)",
+  "Tablo",
+  "Excel 97-2003'ün eski ikili çalışma kitabı biçimi.",
+  "Microsoft Excel, LibreOffice Calc, WPS Spreadsheets, Google E-Tablolar"
+ ],
+ [
+  "xlsx",
+  "Excel Spreadsheet, Office Open XML",
+  "Tablo",
+  "Excel 2007 ve sonrasının varsayılan çalışma kitabı. ZIP içinde XML dosyalarından oluşur.",
+  "Microsoft Excel, LibreOffice Calc, Google E-Tablolar, WPS Office, Apple Numbers"
+ ],
+ [
+  "xlsm",
+  "Excel Macro-Enabled Workbook",
+  "Tablo",
+  "Makro içerebilen Excel çalışma kitabı.",
+  "Microsoft Excel, LibreOffice Calc (makrolar sınırlı)"
+ ],
+ [
+  "xlsb",
+  "Excel Binary Workbook",
+  "Tablo",
+  "Büyük tablolarda hızlı açılan ikili Excel çalışma kitabı.",
+  "Microsoft Excel, LibreOffice Calc"
+ ],
+ [
+  "xlt",
+  "Excel Template (97-2003)",
+  "Tablo",
+  "Eski Excel şablonu.",
+  "Microsoft Excel, LibreOffice Calc"
+ ],
+ [
+  "xltx",
+  "Excel Template, Office Open XML",
+  "Tablo",
+  "Makrosuz Excel şablonu.",
+  "Microsoft Excel, LibreOffice Calc"
+ ],
+ [
+  "ods",
+  "OpenDocument Spreadsheet",
+  "Tablo",
+  "OpenDocument standardında hesap tablosu.",
+  "LibreOffice Calc, Apache OpenOffice Calc, Microsoft Excel, Google E-Tablolar"
+ ],
+ [
+  "csv",
+  "Comma-Separated Values",
+  "Tablo",
+  "Her satırda değerlerin virgülle (Türkçe ayarlarda çoğu zaman noktalı virgülle) ayrıldığı düz metin tablo biçimi.",
+  "Microsoft Excel, LibreOffice Calc, Google E-Tablolar, Not Defteri, Python/pandas"
+ ],
+ [
+  "tsv",
+  "Tab-Separated Values",
+  "Tablo",
+  "Değerlerin sekme karakteriyle ayrıldığı düz metin tablo biçimi.",
+  "Microsoft Excel, LibreOffice Calc, Not Defteri"
+ ],
+ [
+  "numbers",
+  "Numbers spreadsheet (Apple)",
+  "Tablo",
+  "Apple Numbers hesap tablosu.",
+  "Apple Numbers (Mac, iPhone, iPad), iCloud Numbers"
+ ],
+ [
+  "ppt",
+  "PowerPoint Presentation (97-2003)",
+  "Sunum",
+  "PowerPoint'in eski ikili sunum biçimi.",
+  "Microsoft PowerPoint, LibreOffice Impress, Google Slaytlar, WPS Office"
+ ],
+ [
+  "pptx",
+  "PowerPoint Presentation, Office Open XML",
+  "Sunum",
+  "PowerPoint 2007 ve sonrasının varsayılan sunum biçimi.",
+  "Microsoft PowerPoint, LibreOffice Impress, Google Slaytlar, Apple Keynote, WPS Office"
+ ],
+ [
+  "pptm",
+  "PowerPoint Macro-Enabled Presentation",
+  "Sunum",
+  "Makro içerebilen PowerPoint sunumu.",
+  "Microsoft PowerPoint"
+ ],
+ [
+  "pps",
+  "PowerPoint Slide Show (97-2003)",
+  "Sunum",
+  "Açıldığında doğrudan slayt gösterisi başlatan eski PowerPoint dosyası.",
+  "Microsoft PowerPoint, LibreOffice Impress"
+ ],
+ [
+  "ppsx",
+  "PowerPoint Slide Show, Office Open XML",
+  "Sunum",
+  "Açıldığında doğrudan slayt gösterisi başlatan PowerPoint dosyası.",
+  "Microsoft PowerPoint, LibreOffice Impress"
+ ],
+ [
+  "pot",
+  "PowerPoint Template (97-2003)",
+  "Sunum",
+  "Eski PowerPoint şablonu. Aynı uzantı GNU gettext çeviri şablonu için de kullanılır (Portable Object Template).",
+  "Microsoft PowerPoint, LibreOffice Impress; gettext için Poedit"
+ ],
+ [
+  "potx",
+  "PowerPoint Template, Office Open XML",
+  "Sunum",
+  "PowerPoint şablonu.",
+  "Microsoft PowerPoint, LibreOffice Impress"
+ ],
+ [
+  "odp",
+  "OpenDocument Presentation",
+  "Sunum",
+  "OpenDocument standardında sunum dosyası.",
+  "LibreOffice Impress, Apache OpenOffice Impress, Microsoft PowerPoint"
+ ],
+ [
+  "key",
+  "Keynote presentation (Apple)",
+  "Sunum",
+  "Apple Keynote sunumu. Ayrıca bazı programlarda lisans veya şifreleme anahtarı dosyası olarak da görülür.",
+  "Apple Keynote, iCloud Keynote, PowerPoint (dönüştürülerek)"
+ ],
+ [
+  "odg",
+  "OpenDocument Graphics",
+  "Çizim",
+  "OpenDocument standardında çizim dosyası.",
+  "LibreOffice Draw, Apache OpenOffice Draw, Inkscape (içe aktarma)"
+ ],
+ [
+  "accdb",
+  "Access Database",
+  "Veritabanı",
+  "Microsoft Access 2007 ve sonrasının veritabanı dosyası.",
+  "Microsoft Access, LibreOffice Base (ek sürücüyle)"
+ ],
+ [
+  "mdb",
+  "Microsoft Database (Access 97-2003)",
+  "Veritabanı",
+  "Access'in eski veritabanı biçimi.",
+  "Microsoft Access, LibreOffice Base, MDB Viewer Plus"
+ ],
+ [
+  "po",
+  "Portable Object",
+  "Yerelleştirme",
+  "GNU gettext ile yazılım çevirisi yaparken kullanılan çeviri kaynak dosyası.",
+  "Poedit, Lokalize, Virtaal, Not Defteri"
+ ],
+ [
+  "mo",
+  "Machine Object",
+  "Yerelleştirme",
+  "GNU gettext çevirilerinin derlenmiş, makine tarafından okunan hali.",
+  "Poedit (kaynak olarak po kullanılır), gettext araçları"
+ ],
+ [
+  "xlf",
+  "XML Localization Interchange File Format (XLIFF)",
+  "Yerelleştirme",
+  "Çeviri araçları arasında metin alışverişi için XML biçimi.",
+  "Poedit, OmegaT, Trados, memoQ, Not Defteri"
+ ],
+ [
+  "jpg",
+  "Joint Photographic Experts Group",
+  "Resim",
+  "Fotoğraflar için en yaygın kayıplı sıkıştırmalı resim biçimi. Küçük boyutlu ama her kayıtta kalite biraz düşer.",
+  "Windows Fotoğraflar, Paint, tüm web tarayıcıları, IrfanView, GIMP, Photoshop"
+ ],
+ [
+  "jpeg",
+  "Joint Photographic Experts Group",
+  "Resim",
+  "jpg ile aynı biçimdir. Uzantının uzun yazımıdır.",
+  "Windows Fotoğraflar, Paint, tüm web tarayıcıları, IrfanView, GIMP, Photoshop"
+ ],
+ [
+  "jfif",
+  "JPEG File Interchange Format",
+  "Resim",
+  "JPEG dosyalarının bilgisayarlar arasında taşınması için tanımlanmış kapsayıcı. Genellikle jpg gibi açılır.",
+  "Windows Fotoğraflar, Paint, web tarayıcıları, IrfanView"
+ ],
+ [
+  "png",
+  "Portable Network Graphics",
+  "Resim",
+  "Kayıpsız sıkıştırma ve saydamlık destekleyen resim biçimi. Ekran görüntüleri ve logolar için uygundur.",
+  "Windows Fotoğraflar, Paint, web tarayıcıları, GIMP, Photoshop, IrfanView"
+ ],
+ [
+  "apng",
+  "Animated Portable Network Graphics",
+  "Resim",
+  "Animasyon destekleyen PNG uzantısı.",
+  "Firefox, Chrome, Edge, Safari, GIMP"
+ ],
+ [
+  "gif",
+  "Graphics Interchange Format",
+  "Resim",
+  "En fazla 256 renkli, basit animasyon destekleyen resim biçimi.",
+  "Web tarayıcıları, Windows Fotoğraflar, IrfanView, GIMP"
+ ],
+ [
+  "bmp",
+  "Bitmap",
+  "Resim",
+  "Windows'un sıkıştırmasız bit eşlem resmi. Dosya boyutu büyüktür.",
+  "Paint, Windows Fotoğraflar, IrfanView, GIMP"
+ ],
+ [
+  "dib",
+  "Device-Independent Bitmap",
+  "Resim",
+  "bmp biçiminin aygıttan bağımsız halidir.",
+  "Paint, IrfanView"
+ ],
+ [
+  "tif",
+  "Tagged Image File Format",
+  "Resim",
+  "Tarama, baskı ve yayıncılıkta kullanılan, çok sayfalı ve kayıpsız olabilen resim biçimi.",
+  "Windows Fotoğraflar, IrfanView, GIMP, Photoshop, Windows Faks ve Tarama"
+ ],
+ [
+  "tiff",
+  "Tagged Image File Format",
+  "Resim",
+  "tif ile aynı biçimdir.",
+  "Windows Fotoğraflar, IrfanView, GIMP, Photoshop"
+ ],
+ [
+  "webp",
+  "WebP (Web Picture)",
+  "Resim",
+  "Google'ın web için geliştirdiği, JPEG ve PNG'den daha küçük boyutlu resim biçimi.",
+  "Chrome, Edge, Firefox, Safari, Windows Fotoğraflar, GIMP, IrfanView"
+ ],
+ [
+  "heic",
+  "High Efficiency Image Container (HEIF with HEVC)",
+  "Resim",
+  "iPhone ve yeni telefonların fotoğraf için kullandığı yüksek verimli biçim.",
+  "Apple Fotoğraflar, Windows Fotoğraflar (HEIF eklentisiyle), IrfanView, Photoshop"
+ ],
+ [
+  "heif",
+  "High Efficiency Image File Format",
+  "Resim",
+  "HEIC'i de kapsayan, MPEG tarafından geliştirilmiş modern resim biçimi.",
+  "Windows Fotoğraflar (HEIF eklentisiyle), Apple Fotoğraflar, GIMP"
+ ],
+ [
+  "avif",
+  "AV1 Image File Format",
+  "Resim",
+  "AV1 video kodeğine dayalı, çok küçük boyutlu modern resim biçimi.",
+  "Chrome, Firefox, Edge (güncel), GIMP, IrfanView (eklentiyle)"
+ ],
+ [
+  "jxl",
+  "JPEG XL",
+  "Resim",
+  "JPEG'in halefi olarak geliştirilmiş, kayıplı ve kayıpsız çalışabilen resim biçimi.",
+  "GIMP, IrfanView (eklentiyle), Firefox (ayarla), Windows Fotoğraflar (eklentiyle)"
+ ],
+ [
+  "jp2",
+  "JPEG 2000",
+  "Resim",
+  "JPEG'den farklı dalgacık sıkıştırması kullanan, tıbbi ve arşiv alanlarında yaygın resim biçimi.",
+  "IrfanView, GIMP, Photoshop, Safari"
+ ],
+ [
+  "ico",
+  "Icon",
+  "Resim",
+  "Windows simgeleri için çok boyutlu resim dosyası.",
+  "IrfanView, GIMP, IcoFX, Paint.NET"
+ ],
+ [
+  "cur",
+  "Cursor",
+  "Resim",
+  "Windows fare imleci dosyası.",
+  "IcoFX, RealWorld Cursor Editor"
+ ],
+ [
+  "ani",
+  "Animated Cursor",
+  "Resim",
+  "Windows animasyonlu imleç dosyası.",
+  "RealWorld Cursor Editor, Windows Fare Ayarları"
+ ],
+ [
+  "icns",
+  "Apple Icon Image",
+  "Resim",
+  "macOS uygulama simgesi biçimi.",
+  "Önizleme (Mac), IrfanView (eklentiyle), GIMP"
+ ],
+ [
+  "svg",
+  "Scalable Vector Graphics",
+  "Resim",
+  "Yeniden boyutlandırıldığında kalite kaybetmeyen XML tabanlı vektör çizim biçimi.",
+  "Web tarayıcıları, Inkscape, Adobe Illustrator, Not Defteri (kaynak), GIMP"
+ ],
+ [
+  "svgz",
+  "Compressed Scalable Vector Graphics (gzip)",
+  "Resim",
+  "Gzip ile sıkıştırılmış SVG.",
+  "Inkscape, web tarayıcıları, Illustrator"
+ ],
+ [
+  "psd",
+  "Photoshop Document",
+  "Resim",
+  "Adobe Photoshop'un katmanları saklayan belge biçimi.",
+  "Adobe Photoshop, GIMP, Photopea (web), Affinity Photo, Krita"
+ ],
+ [
+  "ai",
+  "Adobe Illustrator Artwork",
+  "Resim",
+  "Adobe Illustrator vektör çizim dosyası.",
+  "Adobe Illustrator, Inkscape (sınırlı), Affinity Designer"
+ ],
+ [
+  "eps",
+  "Encapsulated PostScript",
+  "Resim",
+  "Baskı ve yayıncılıkta kullanılan PostScript tabanlı vektör grafik.",
+  "Adobe Illustrator, Inkscape, GSview, Ghostscript"
+ ],
+ [
+  "indd",
+  "InDesign Document",
+  "Tasarım",
+  "Adobe InDesign sayfa düzeni belgesi. Kitap, dergi ve broşür için.",
+  "Adobe InDesign"
+ ],
+ [
+  "xd",
+  "Adobe Experience Design",
+  "Tasarım",
+  "Adobe XD arayüz ve prototip tasarım dosyası.",
+  "Adobe XD"
+ ],
+ [
+  "fig",
+  "Figma design file (also MATLAB Figure)",
+  "Tasarım",
+  "Figma tasarım dosyası. MATLAB'da ise grafik figür dosyasıdır (MATLAB Figure).",
+  "Figma; MATLAB için MATLAB"
+ ],
+ [
+  "sketch",
+  "Sketch design file",
+  "Tasarım",
+  "Sketch uygulamasının arayüz tasarım dosyası.",
+  "Sketch (Mac), Figma (içe aktarma), Lunacy"
+ ],
+ [
+  "cdr",
+  "CorelDRAW",
+  "Resim",
+  "CorelDRAW vektör çizim dosyası.",
+  "CorelDRAW, Inkscape (sınırlı), Affinity Designer"
+ ],
+ [
+  "raw",
+  "Raw image",
+  "Resim",
+  "Kamera sensöründen işlenmemiş ham görüntü verisi. Üreticiye göre değişir.",
+  "Adobe Lightroom, Photoshop, RawTherapee, darktable, Windows Fotoğraflar (codec ile)"
+ ],
+ [
+  "cr2",
+  "Canon Raw version 2",
+  "Resim",
+  "Canon fotoğraf makinelerinin ham görüntü dosyası.",
+  "Adobe Lightroom, Photoshop, Canon Digital Photo Professional, RawTherapee, darktable"
+ ],
+ [
+  "cr3",
+  "Canon Raw version 3",
+  "Resim",
+  "Canon'un yeni nesil makinelerinde kullanılan ham görüntü dosyası.",
+  "Adobe Lightroom, Photoshop, Canon Digital Photo Professional, darktable"
+ ],
+ [
+  "nef",
+  "Nikon Electronic Format",
+  "Resim",
+  "Nikon makinelerinin ham görüntü dosyası.",
+  "Adobe Lightroom, Photoshop, Nikon NX Studio, RawTherapee, darktable"
+ ],
+ [
+  "arw",
+  "Sony Alpha Raw",
+  "Resim",
+  "Sony Alpha serisi makinelerin ham görüntü dosyası.",
+  "Adobe Lightroom, Photoshop, Sony Imaging Edge, RawTherapee, darktable"
+ ],
+ [
+  "orf",
+  "Olympus Raw Format",
+  "Resim",
+  "Olympus makinelerinin ham görüntü dosyası.",
+  "Adobe Lightroom, OM Workspace, RawTherapee, darktable"
+ ],
+ [
+  "raf",
+  "Raw Fuji Format",
+  "Resim",
+  "Fujifilm makinelerinin ham görüntü dosyası.",
+  "Adobe Lightroom, Capture One, RawTherapee, darktable"
+ ],
+ [
+  "dng",
+  "Digital Negative",
+  "Resim",
+  "Adobe'nin açık ham görüntü biçimi. Pek çok makine ve telefon destekler.",
+  "Adobe Lightroom, Photoshop, RawTherapee, darktable, Windows Fotoğraflar (codec ile)"
+ ],
+ [
+  "tga",
+  "Truevision Graphics Adapter (TARGA)",
+  "Resim",
+  "Truevision TARGA ekran kartının oluşturduğu eski ama hâlâ oyun dokularında kullanılan resim biçimi.",
+  "GIMP, Photoshop, IrfanView, Paint.NET"
+ ],
+ [
+  "pcx",
+  "PiCture eXchange (PC Paintbrush)",
+  "Resim",
+  "ZSoft PC Paintbrush programının eski DOS dönemi resim biçimi.",
+  "IrfanView, GIMP, Paint.NET"
+ ],
+ [
+  "ppm",
+  "Portable Pixmap",
+  "Resim",
+  "Netpbm ailesinin düz metin ya da ikili renkli resim biçimi.",
+  "GIMP, IrfanView, ImageMagick"
+ ],
+ [
+  "pgm",
+  "Portable Graymap",
+  "Resim",
+  "Netpbm ailesinin gri tonlu resim biçimi.",
+  "GIMP, IrfanView, ImageMagick"
+ ],
+ [
+  "pbm",
+  "Portable Bitmap",
+  "Resim",
+  "Netpbm ailesinin siyah beyaz resim biçimi.",
+  "GIMP, IrfanView, ImageMagick"
+ ],
+ [
+  "xcf",
+  "eXperimental Computing Facility (GIMP native format)",
+  "Resim",
+  "GIMP'in katmanlı kendi resim biçimi.",
+  "GIMP, Krita (içe aktarma), Photopea"
+ ],
+ [
+  "kra",
+  "Krita document",
+  "Resim",
+  "Krita çizim programının katmanlı belge biçimi.",
+  "Krita"
+ ],
+ [
+  "ora",
+  "OpenRaster",
+  "Resim",
+  "Katmanlı resimler için açık ve ortak biçim.",
+  "Krita, GIMP, MyPaint"
+ ],
+ [
+  "emf",
+  "Enhanced Metafile",
+  "Resim",
+  "Windows'un vektör ve bit eşlem karışık grafik biçimi.",
+  "Microsoft Word, PowerPoint, Inkscape, IrfanView"
+ ],
+ [
+  "wmf",
+  "Windows Metafile",
+  "Resim",
+  "Windows'un eski vektör grafik biçimi.",
+  "Microsoft Word, PowerPoint, Inkscape, IrfanView"
+ ],
+ [
+  "dds",
+  "DirectDraw Surface",
+  "Resim",
+  "DirectX oyunlarında dokular için kullanılan resim biçimi.",
+  "Paint.NET (eklentiyle), GIMP, NVIDIA Texture Tools"
+ ],
+ [
+  "exr",
+  "OpenEXR (EXtended Range)",
+  "Resim",
+  "Yüksek dinamik aralıklı, film ve görsel efekt sektöründe kullanılan resim biçimi.",
+  "Blender, Photoshop, Nuke, GIMP"
+ ],
+ [
+  "hdr",
+  "High Dynamic Range (Radiance HDR); also C/C++ header",
+  "Resim",
+  "Radiance HDR resim biçimi. Bazı projelerde C/C++ başlık dosyası olarak da kullanılır.",
+  "Photoshop, GIMP, Blender; kod için Visual Studio, VS Code"
+ ],
+ [
+  "pict",
+  "Picture (Apple QuickDraw)",
+  "Resim",
+  "Eski Macintosh resim biçimi.",
+  "Önizleme (eski sürümler), IrfanView, GIMP"
+ ],
+ [
+  "mp3",
+  "MPEG-1 Audio Layer III (MPEG = Moving Picture Experts Group)",
+  "Ses",
+  "En yaygın kayıplı ses sıkıştırma biçimi. Müzik ve podcast için kullanılır.",
+  "Windows Media Player, VLC, foobar2000, AIMP, Winamp, tüm telefonlar"
+ ],
+ [
+  "wav",
+  "Waveform Audio File Format",
+  "Ses",
+  "Windows'un sıkıştırmasız ses biçimi. Kalite yüksek, boyut büyüktür.",
+  "Windows Media Player, VLC, Audacity, foobar2000, Reaper"
+ ],
+ [
+  "wma",
+  "Windows Media Audio",
+  "Ses",
+  "Microsoft'un kayıplı ya da kayıpsız ses biçimi.",
+  "Windows Media Player, VLC, foobar2000"
+ ],
+ [
+  "aac",
+  "Advanced Audio Coding",
+  "Ses",
+  "MP3'ün halefi olarak tasarlanan, aynı bit hızında daha iyi kaliteli ses biçimi.",
+  "VLC, foobar2000, Windows Media Player, iTunes, telefonlar"
+ ],
+ [
+  "m4a",
+  "MPEG-4 Audio",
+  "Ses",
+  "MPEG-4 kapsayıcısında genellikle AAC ya da ALAC ses. iTunes ve iPhone'da yaygındır.",
+  "iTunes, VLC, foobar2000, Windows Media Player, telefonlar"
+ ],
+ [
+  "m4b",
+  "MPEG-4 Audiobook",
+  "Ses",
+  "Bölüm işaretli ve kaldığı yeri hatırlayan sesli kitap biçimi.",
+  "Apple Books, VLC, Smart AudioBook Player, Voice Dream (iOS), BookPlayer"
+ ],
+ [
+  "m4r",
+  "MPEG-4 Ringtone",
+  "Ses",
+  "iPhone zil sesi dosyası.",
+  "iTunes, Müzik (Apple), VLC"
+ ],
+ [
+  "flac",
+  "Free Lossless Audio Codec",
+  "Ses",
+  "Kalite kaybı olmadan sıkıştıran açık ses biçimi.",
+  "VLC, foobar2000, AIMP, Winamp, Windows Media Player (Windows 10 sonrası)"
+ ],
+ [
+  "ogg",
+  "Ogg (Xiph.Org container; not an acronym)",
+  "Ses",
+  "Xiph.Org'un açık kapsayıcısı. İçinde genellikle Vorbis sesi vardır.",
+  "VLC, foobar2000, AIMP, Winamp, Firefox"
+ ],
+ [
+  "oga",
+  "Ogg Audio",
+  "Ses",
+  "Ogg kapsayıcısında ses dosyası.",
+  "VLC, foobar2000"
+ ],
+ [
+  "opus",
+  "Opus",
+  "Ses",
+  "Konuşma ve müzik için çok verimli açık ses kodeği. WhatsApp sesli mesajlarında da kullanılır.",
+  "VLC, foobar2000, Firefox, Chrome, MPV"
+ ],
+ [
+  "spx",
+  "Speex",
+  "Ses",
+  "Konuşma için tasarlanmış açık ses kodeği. Opus yerini almıştır.",
+  "VLC, foobar2000"
+ ],
+ [
+  "aiff",
+  "Audio Interchange File Format",
+  "Ses",
+  "Apple'ın sıkıştırmasız ses biçimi.",
+  "iTunes, VLC, Audacity, foobar2000"
+ ],
+ [
+  "aif",
+  "Audio Interchange File Format",
+  "Ses",
+  "aiff ile aynı biçimdir.",
+  "iTunes, VLC, Audacity, foobar2000"
+ ],
+ [
+  "amr",
+  "Adaptive Multi-Rate",
+  "Ses",
+  "Cep telefonlarında konuşma kaydı için kullanılan düşük boyutlu ses biçimi.",
+  "VLC, foobar2000 (eklentiyle), QuickTime"
+ ],
+ [
+  "mid",
+  "Musical Instrument Digital Interface",
+  "Müzik",
+  "Ses değil, nota ve çalgı komutlarını saklayan MIDI dizi dosyası.",
+  "Windows Media Player, VLC, VanBasco, MuseScore, Reaper"
+ ],
+ [
+  "midi",
+  "Musical Instrument Digital Interface",
+  "Müzik",
+  "mid ile aynıdır.",
+  "Windows Media Player, VLC, MuseScore, Reaper"
+ ],
+ [
+  "ape",
+  "Monkey's Audio",
+  "Ses",
+  "Kayıpsız sıkıştıran ses biçimi.",
+  "foobar2000, AIMP, VLC, Winamp"
+ ],
+ [
+  "wv",
+  "WavPack",
+  "Ses",
+  "Kayıpsız ya da hibrit ses sıkıştırma biçimi.",
+  "foobar2000, AIMP, VLC"
+ ],
+ [
+  "ac3",
+  "Audio Codec 3 (Dolby Digital)",
+  "Ses",
+  "DVD ve TV yayınlarında kullanılan çok kanallı Dolby Digital ses.",
+  "VLC, MPC-HC, MPV, Kodi"
+ ],
+ [
+  "dts",
+  "Digital Theater Systems",
+  "Ses",
+  "Sinema ve DVD/Blu-ray için çok kanallı ses biçimi.",
+  "VLC, MPC-HC, MPV"
+ ],
+ [
+  "mka",
+  "Matroska Audio",
+  "Ses",
+  "Matroska kapsayıcısında ses dosyası.",
+  "VLC, foobar2000, MPC-HC"
+ ],
+ [
+  "ra",
+  "RealAudio",
+  "Ses",
+  "RealNetworks'ün eski internet ses biçimi.",
+  "VLC, RealPlayer"
+ ],
+ [
+  "caf",
+  "Core Audio Format",
+  "Ses",
+  "Apple'ın Core Audio çerçevesi için ses biçimi.",
+  "VLC, Audacity (kitaplıkla), macOS uygulamaları"
+ ],
+ [
+  "au",
+  "Audio (Sun/NeXT audio file)",
+  "Ses",
+  "Sun ve NeXT sistemlerinin basit ses biçimi.",
+  "VLC, Audacity"
+ ],
+ [
+  "mp2",
+  "MPEG-1 Audio Layer II",
+  "Ses",
+  "MP3'ün öncülü. Yayıncılıkta (DAB radyo, DVB) kullanılır.",
+  "VLC, foobar2000, Winamp"
+ ],
+ [
+  "m3u",
+  "MP3 URL (playlist)",
+  "Çalma listesi",
+  "Medya dosyalarının yollarını sıralayan düz metin çalma listesi.",
+  "VLC, foobar2000, Winamp, Windows Media Player, Not Defteri"
+ ],
+ [
+  "m3u8",
+  "MP3 URL, UTF-8 encoded (playlist; also HLS stream index)",
+  "Çalma listesi",
+  "UTF-8 kodlu çalma listesi. Aynı zamanda HTTP Live Streaming canlı yayın dizinidir.",
+  "VLC, foobar2000, MPV, Safari, ffmpeg"
+ ],
+ [
+  "pls",
+  "Playlist (SHOUTcast/Winamp)",
+  "Çalma listesi",
+  "INI benzeri biçimde çalma listesi. İnternet radyolarında yaygındır.",
+  "VLC, Winamp, foobar2000, Not Defteri"
+ ],
+ [
+  "wpl",
+  "Windows Playlist",
+  "Çalma listesi",
+  "Windows Media Player çalma listesi.",
+  "Windows Media Player, VLC"
+ ],
+ [
+  "xspf",
+  "XML Shareable Playlist Format",
+  "Çalma listesi",
+  "Açık XML çalma listesi biçimi.",
+  "VLC, foobar2000, Not Defteri"
+ ],
+ [
+  "cue",
+  "Cue sheet",
+  "Ses",
+  "Bir CD görüntüsü ya da tek ses dosyasındaki parça sınırlarını tanımlayan metin dosyası.",
+  "foobar2000, VLC, Exact Audio Copy, Not Defteri"
+ ],
+ [
+  "mod",
+  "Module (tracker music)",
+  "Ses",
+  "Örnek sesler ve nota dizisini bir arada saklayan tracker müzik modülü. Bazı kameralarda video dosyası olarak da görülür.",
+  "OpenMPT, VLC, foobar2000 (eklentiyle), XMPlay"
+ ],
+ [
+  "sf2",
+  "SoundFont 2",
+  "Ses",
+  "MIDI çalmak için enstrüman örnekleri taşıyan ses bankası.",
+  "VirtualMIDISynth, Polyphone, FluidSynth, MuseScore"
+ ],
+ [
+  "mp4",
+  "MPEG-4 Part 14",
+  "Video",
+  "Video, ses ve altyazı taşıyabilen en yaygın video kapsayıcısı.",
+  "VLC, Windows Medya Oynatıcı, Filmler ve TV, MPC-HC, tüm tarayıcılar, telefonlar"
+ ],
+ [
+  "m4v",
+  "MPEG-4 Video (Apple)",
+  "Video",
+  "Apple'ın mp4'e çok benzeyen video biçimi. iTunes satın alımlarında DRM içerebilir.",
+  "VLC, iTunes, QuickTime, MPC-HC"
+ ],
+ [
+  "mkv",
+  "Matroska Video",
+  "Video",
+  "Sınırsız ses, altyazı ve video izi taşıyabilen açık kapsayıcı.",
+  "VLC, MPC-HC, MPV, PotPlayer, Kodi"
+ ],
+ [
+  "avi",
+  "Audio Video Interleave",
+  "Video",
+  "Microsoft'un 1992'den kalma video kapsayıcısı.",
+  "VLC, Windows Medya Oynatıcı, MPC-HC, PotPlayer"
+ ],
+ [
+  "mov",
+  "Movie (Apple QuickTime)",
+  "Video",
+  "Apple QuickTime video biçimi.",
+  "QuickTime, VLC, iTunes, MPC-HC, Windows Filmler ve TV"
+ ],
+ [
+  "wmv",
+  "Windows Media Video",
+  "Video",
+  "Microsoft'un video biçimi.",
+  "Windows Media Player, VLC, MPC-HC"
+ ],
+ [
+  "flv",
+  "Flash Video",
+  "Video",
+  "Adobe Flash'ın video biçimi. Flash'ın kullanımdan kalkmasıyla azaldı.",
+  "VLC, MPC-HC, MPV, PotPlayer"
+ ],
+ [
+  "f4v",
+  "Flash MP4 Video",
+  "Video",
+  "Adobe Flash'ın MP4 tabanlı video biçimi.",
+  "VLC, MPC-HC, PotPlayer"
+ ],
+ [
+  "webm",
+  "WebM (open web media format by Google)",
+  "Video",
+  "Web için tasarlanmış VP8/VP9/AV1 video ve Vorbis/Opus ses taşıyan açık kapsayıcı.",
+  "Chrome, Firefox, Edge, VLC, MPV"
+ ],
+ [
+  "mpg",
+  "MPEG (Moving Picture Experts Group) video",
+  "Video",
+  "MPEG-1 ya da MPEG-2 video dosyası.",
+  "VLC, Windows Medya Oynatıcı, MPC-HC"
+ ],
+ [
+  "mpeg",
+  "MPEG (Moving Picture Experts Group) video",
+  "Video",
+  "mpg ile aynıdır.",
+  "VLC, Windows Medya Oynatıcı, MPC-HC"
+ ],
+ [
+  "3gp",
+  "3rd Generation Partnership Project",
+  "Video",
+  "Eski cep telefonlarının küçük boyutlu video biçimi.",
+  "VLC, MPC-HC, QuickTime"
+ ],
+ [
+  "3g2",
+  "3rd Generation Partnership Project 2",
+  "Video",
+  "CDMA telefonların 3gp benzeri video biçimi.",
+  "VLC, QuickTime"
+ ],
+ [
+  "vob",
+  "Video Object",
+  "Video",
+  "DVD'lerdeki video, ses ve altyazı dosyası.",
+  "VLC, MPC-HC, PotPlayer, DVD oynatıcılar"
+ ],
+ [
+  "ifo",
+  "Information file (DVD)",
+  "Video",
+  "DVD'lerin bölüm ve menü bilgisi dosyası.",
+  "VLC, MPC-HC, DVD oynatıcılar"
+ ],
+ [
+  "ts",
+  "Transport Stream (MPEG-2); also TypeScript source",
+  "Video",
+  "MPEG-2 taşıma akışı olarak TV yayını kayıtlarında ya da TypeScript programlama dili kaynak dosyası olarak görülür.",
+  "Video için VLC, MPC-HC; TypeScript için Visual Studio Code, WebStorm"
+ ],
+ [
+  "m2ts",
+  "MPEG-2 Transport Stream (Blu-ray)",
+  "Video",
+  "Blu-ray disklerde ve bazı kameralarda kullanılan MPEG-2 taşıma akışı.",
+  "VLC, MPC-HC, PotPlayer"
+ ],
+ [
+  "mts",
+  "MPEG Transport Stream (AVCHD camera)",
+  "Video",
+  "AVCHD formatındaki kameraların video dosyası.",
+  "VLC, MPC-HC, PotPlayer"
+ ],
+ [
+  "ogv",
+  "Ogg Video",
+  "Video",
+  "Ogg kapsayıcısında Theora video dosyası.",
+  "VLC, Firefox, MPC-HC"
+ ],
+ [
+  "rm",
+  "RealMedia",
+  "Video",
+  "RealNetworks'ün video ve ses kapsayıcısı.",
+  "VLC, RealPlayer"
+ ],
+ [
+  "rmvb",
+  "RealMedia Variable Bitrate",
+  "Video",
+  "RealMedia'nın değişken bit hızlı sürümü.",
+  "VLC, MPC-HC, RealPlayer"
+ ],
+ [
+  "asf",
+  "Advanced Systems Format",
+  "Video",
+  "Microsoft'un ses ve video akışı kapsayıcısı. wma ve wmv bu kapsayıcıyı kullanır.",
+  "Windows Media Player, VLC"
+ ],
+ [
+  "swf",
+  "Shockwave Flash (originally Small Web Format)",
+  "Video",
+  "Adobe Flash animasyon ve oyun dosyası. Tarayıcılar Flash desteğini kaldırmıştır.",
+  "Ruffle, Flash Player Projector, VLC (sınırlı)"
+ ],
+ [
+  "fla",
+  "Flash Animation source",
+  "Video",
+  "Adobe Flash/Animate kaynak çizim dosyası.",
+  "Adobe Animate"
+ ],
+ [
+  "mxf",
+  "Material Exchange Format",
+  "Video",
+  "Yayıncılıkta kullanılan profesyonel video kapsayıcısı.",
+  "VLC, DaVinci Resolve, Premiere Pro"
+ ],
+ [
+  "prproj",
+  "Premiere Pro Project",
+  "Video",
+  "Adobe Premiere Pro video kurgu projesi.",
+  "Adobe Premiere Pro"
+ ],
+ [
+  "aep",
+  "After Effects Project",
+  "Video",
+  "Adobe After Effects animasyon projesi.",
+  "Adobe After Effects"
+ ],
+ [
+  "ttf",
+  "TrueType Font",
+  "Yazı tipi",
+  "Apple ve Microsoft'un geliştirdiği ölçeklenebilir yazı tipi biçimi.",
+  "Windows Yazı Tipi Önizleme, Word, Photoshop, FontForge"
+ ],
+ [
+  "otf",
+  "OpenType Font",
+  "Yazı tipi",
+  "TrueType ve PostScript özelliklerini birleştiren gelişmiş yazı tipi biçimi.",
+  "Windows Yazı Tipi Önizleme, Word, Photoshop, FontForge"
+ ],
+ [
+  "ttc",
+  "TrueType Collection",
+  "Yazı tipi",
+  "Birden çok TrueType yazı tipini tek dosyada toplar.",
+  "Windows Yazı Tipi Önizleme, FontForge"
+ ],
+ [
+  "woff",
+  "Web Open Font Format",
+  "Yazı tipi",
+  "Web sayfalarında kullanılmak üzere sıkıştırılmış yazı tipi.",
+  "Web tarayıcıları, FontForge"
+ ],
+ [
+  "woff2",
+  "Web Open Font Format 2",
+  "Yazı tipi",
+  "WOFF'un daha iyi sıkıştırılmış ikinci sürümü.",
+  "Web tarayıcıları, FontForge"
+ ],
+ [
+  "eot",
+  "Embedded OpenType",
+  "Yazı tipi",
+  "Microsoft'un web sayfalarına gömülen eski yazı tipi biçimi.",
+  "Internet Explorer, FontForge"
+ ],
+ [
+  "fon",
+  "Font (Windows bitmap font)",
+  "Yazı tipi",
+  "Windows'un eski bit eşlem yazı tipi kitaplığı.",
+  "Windows Yazı Tipleri, FontForge"
+ ],
+ [
+  "pfb",
+  "Printer Font Binary (PostScript Type 1)",
+  "Yazı tipi",
+  "Adobe PostScript Type 1 yazı tipinin ikili dosyası.",
+  "FontForge, eski Adobe uygulamaları"
+ ],
+ [
+  "pfm",
+  "Printer Font Metrics",
+  "Yazı tipi",
+  "PostScript Type 1 yazı tipi ölçü bilgileri.",
+  "FontForge, eski Adobe uygulamaları"
+ ],
+ [
+  "dwg",
+  "Drawing (AutoCAD)",
+  "CAD",
+  "AutoCAD'in kendi çizim dosyası biçimi.",
+  "AutoCAD, DWG TrueView, LibreCAD (sınırlı), FreeCAD"
+ ],
+ [
+  "dxf",
+  "Drawing Exchange Format",
+  "CAD",
+  "CAD programları arasında çizim alışverişi için Autodesk biçimi.",
+  "AutoCAD, LibreCAD, FreeCAD, DraftSight, Inkscape"
+ ],
+ [
+  "stl",
+  "Stereolithography",
+  "3B",
+  "3B yazıcı için yüzeyleri üçgenlerle tanımlayan model dosyası.",
+  "Cura, PrusaSlicer, Blender, Windows 3D Görüntüleyici, MeshLab"
+ ],
+ [
+  "fbx",
+  "Filmbox",
+  "3B",
+  "Autodesk'in 3B model ve animasyon değişim biçimi.",
+  "Blender, Maya, 3ds Max, Unity, Unreal Engine"
+ ],
+ [
+  "obj",
+  "Object (Wavefront OBJ)",
+  "3B",
+  "Wavefront'un 3B model biçimi. Aynı uzantı derlenmiş nesne dosyası için de görülür.",
+  "Blender, MeshLab, Windows 3D Görüntüleyici"
+ ],
+ [
+  "blend",
+  "Blender file",
+  "3B",
+  "Blender'ın sahne ve proje dosyası.",
+  "Blender"
+ ],
+ [
+  "dae",
+  "Digital Asset Exchange (COLLADA)",
+  "3B",
+  "COLLADA 3B model alışveriş biçimi.",
+  "Blender, SketchUp, Maya"
+ ],
+ [
+  "gltf",
+  "GL Transmission Format",
+  "3B",
+  "Web ve AR için tasarlanmış JSON tabanlı 3B model biçimi.",
+  "Blender, Windows 3D Görüntüleyici, web görüntüleyiciler"
+ ],
+ [
+  "glb",
+  "GL Transmission Format Binary",
+  "3B",
+  "gltf'nin tek dosyalık ikili sürümü.",
+  "Blender, Windows 3D Görüntüleyici, web görüntüleyiciler"
+ ],
+ [
+  "ply",
+  "Polygon File Format (Stanford Triangle Format)",
+  "3B",
+  "Tarayıcılarla elde edilen 3B nokta bulutu ve ağ dosyası.",
+  "MeshLab, Blender, CloudCompare"
+ ],
+ [
+  "step",
+  "Standard for the Exchange of Product Data (STEP)",
+  "CAD",
+  "Mühendislik CAD verisi alışverişi için ISO 10303 biçimi.",
+  "FreeCAD, SolidWorks, Fusion 360, CATIA"
+ ],
+ [
+  "stp",
+  "Standard for the Exchange of Product Data (STEP)",
+  "CAD",
+  "step ile aynıdır.",
+  "FreeCAD, SolidWorks, Fusion 360, CATIA"
+ ],
+ [
+  "iges",
+  "Initial Graphics Exchange Specification",
+  "CAD",
+  "Eski bir CAD veri alışveriş biçimi.",
+  "FreeCAD, SolidWorks, Fusion 360"
+ ],
+ [
+  "igs",
+  "Initial Graphics Exchange Specification",
+  "CAD",
+  "iges ile aynıdır.",
+  "FreeCAD, SolidWorks, Fusion 360"
+ ],
+ [
+  "skp",
+  "SketchUp",
+  "3B",
+  "SketchUp 3B model dosyası.",
+  "SketchUp"
+ ],
+ [
+  "3mf",
+  "3D Manufacturing Format",
+  "3B",
+  "Microsoft ve konsorsiyumun 3B baskı için STL'ye alternatif biçimi.",
+  "Cura, PrusaSlicer, Windows 3D Builder"
+ ],
+ [
+  "gcode",
+  "G-code (Geometric code)",
+  "3B",
+  "CNC ve 3B yazıcıya hareket komutlarını söyleyen metin tabanlı dil.",
+  "Cura, PrusaSlicer, Pronterface, Not Defteri"
+ ],
+ [
+  "3ds",
+  "3D Studio",
+  "3B",
+  "Eski 3D Studio model biçimi.",
+  "Blender, MeshLab, 3ds Max"
+ ],
+ [
+  "max",
+  "3ds Max scene",
+  "3B",
+  "Autodesk 3ds Max sahne dosyası.",
+  "3ds Max"
+ ],
+ [
+  "sldprt",
+  "SolidWorks Part",
+  "CAD",
+  "SolidWorks parça dosyası.",
+  "SolidWorks, eDrawings"
+ ],
+ [
+  "sldasm",
+  "SolidWorks Assembly",
+  "CAD",
+  "SolidWorks montaj dosyası.",
+  "SolidWorks, eDrawings"
+ ],
+ [
+  "usdz",
+  "Universal Scene Description Zip",
+  "3B",
+  "Apple AR için paketlenmiş USD sahne dosyası.",
+  "iPhone/iPad AR Quick Look, Blender, Reality Composer"
+ ],
+ [
+  "ifc",
+  "Industry Foundation Classes",
+  "CAD",
+  "Yapı bilgi modeli (BIM) alışveriş biçimi.",
+  "Revit, ArchiCAD, FreeCAD, BIMvision"
+ ],
+ [
+  "rvt",
+  "Revit project",
+  "CAD",
+  "Autodesk Revit yapı bilgi modeli.",
+  "Autodesk Revit"
+ ],
+ [
+  "shp",
+  "Shapefile (Esri)",
+  "Harita",
+  "Coğrafi bilgi sistemlerinde vektör harita verisi.",
+  "QGIS, ArcGIS"
+ ],
+ [
+  "zip",
+  "Zip (not an acronym; means to move quickly)",
+  "Arşiv",
+  "Dosyaları sıkıştırıp tek dosyada toplayan en yaygın arşiv biçimi. Windows'ta yerleşik desteklenir.",
+  "Windows Gezgini, 7-Zip, WinRAR, WinZip, PeaZip, macOS Arşiv Yardımcısı"
+ ],
+ [
+  "zipx",
+  "Extended Zip (WinZip)",
+  "Arşiv",
+  "WinZip'in gelişmiş sıkıştırma yöntemleri kullanan ZIP uzantısı.",
+  "WinZip, 7-Zip, WinRAR"
+ ],
+ [
+  "rar",
+  "Roshal Archive (named after Eugene Roshal)",
+  "Arşiv",
+  "WinRAR'ın yüksek sıkıştırma oranlı arşiv biçimi.",
+  "WinRAR, 7-Zip, PeaZip, The Unarchiver"
+ ],
+ [
+  "7z",
+  "7-Zip archive",
+  "Arşiv",
+  "7-Zip'in LZMA ile çok yüksek oranda sıkıştıran açık arşiv biçimi.",
+  "7-Zip, PeaZip, WinRAR, Keka"
+ ],
+ [
+  "tar",
+  "Tape Archive",
+  "Arşiv",
+  "Unix'in dosyaları sıkıştırmadan tek akışta birleştirdiği arşiv biçimi.",
+  "7-Zip, WinRAR, tar komutu, PeaZip"
+ ],
+ [
+  "gz",
+  "GNU zip (gzip)",
+  "Arşiv",
+  "Gzip ile sıkıştırılmış tek dosya.",
+  "7-Zip, WinRAR, gzip komutu"
+ ],
+ [
+  "tgz",
+  "Tar archive compressed with Gzip",
+  "Arşiv",
+  "tar arşivinin gzip ile sıkıştırılmış hali. tar.gz ile aynıdır.",
+  "7-Zip, WinRAR, tar -xzf"
+ ],
+ [
+  "bz2",
+  "bzip2 (Burrows-Wheeler block-sorting compression)",
+  "Arşiv",
+  "Bzip2 ile sıkıştırılmış tek dosya.",
+  "7-Zip, WinRAR, bzip2 komutu"
+ ],
+ [
+  "xz",
+  "XZ (LZMA2-based compression, from the XZ Utils project)",
+  "Arşiv",
+  "LZMA2 ile yüksek oranlı sıkıştırılmış tek dosya.",
+  "7-Zip, WinRAR, xz komutu"
+ ],
+ [
+  "zst",
+  "Zstandard",
+  "Arşiv",
+  "Facebook'un geliştirdiği hızlı ve iyi oranlı sıkıştırma biçimi.",
+  "7-Zip (güncel sürümler), zstd komutu, PeaZip"
+ ],
+ [
+  "lz4",
+  "LZ4 (Lempel-Ziv 4)",
+  "Arşiv",
+  "Çok hızlı sıkıştırma ve açma sağlayan biçim.",
+  "7-Zip (eklentiyle), lz4 komutu"
+ ],
+ [
+  "lzma",
+  "Lempel-Ziv-Markov chain Algorithm",
+  "Arşiv",
+  "LZMA algoritmasıyla sıkıştırılmış dosya.",
+  "7-Zip, xz komutu"
+ ],
+ [
+  "z",
+  "compress (Lempel-Ziv-Welch)",
+  "Arşiv",
+  "Eski Unix compress aracıyla sıkıştırılmış dosya.",
+  "7-Zip, gzip komutu"
+ ],
+ [
+  "cab",
+  "Cabinet",
+  "Arşiv",
+  "Microsoft'un kurulum paketlerinde kullandığı sıkıştırılmış arşiv.",
+  "Windows Gezgini, 7-Zip, WinRAR, expand.exe"
+ ],
+ [
+  "arj",
+  "Archived by Robert Jung",
+  "Arşiv",
+  "Robert Jung'un 1990'lardan kalma DOS arşiv biçimi.",
+  "7-Zip, WinRAR, PeaZip"
+ ],
+ [
+  "lzh",
+  "Lempel-Ziv Huffman (LHA)",
+  "Arşiv",
+  "Japonya'da yaygın olan LHA arşiv biçimi.",
+  "7-Zip, WinRAR, PeaZip"
+ ],
+ [
+  "cpio",
+  "Copy In, Copy Out",
+  "Arşiv",
+  "Unix arşiv ve yedekleme biçimi. RPM ve initramfs de bunu kullanır.",
+  "7-Zip, cpio komutu"
+ ],
+ [
+  "iso",
+  "ISO 9660 disc image (International Organization for Standardization)",
+  "Disk görüntüsü",
+  "CD, DVD ya da Blu-ray diskin birebir kopyası. Windows'ta çift tıklayıp sürücü olarak bağlanır.",
+  "Windows Gezgini (bağla), 7-Zip, Rufus (USB'ye yazma), VirtualBox, VLC, ImgBurn"
+ ],
+ [
+  "img",
+  "Disk image",
+  "Disk görüntüsü",
+  "Disk ya da bölümün ham kopyası. Raspberry Pi gibi aygıtların kurulum imajlarında da kullanılır.",
+  "Raspberry Pi Imager, Balena Etcher, Rufus, 7-Zip"
+ ],
+ [
+  "dmg",
+  "Apple Disk Image",
+  "Disk görüntüsü",
+  "macOS yazılım dağıtımında kullanılan disk görüntüsü.",
+  "macOS, 7-Zip, DMG Extractor"
+ ],
+ [
+  "bin",
+  "Binary",
+  "İkili",
+  "Metin olmayan ikili veri. Çoğunlukla CD görüntüsü (cue ile), aygıt yazılımı ya da genel ikili dosyadır.",
+  "İçeriğe bağlı. CD için cue ile birlikte ImgBurn, aygıt yazılımı için üreticinin aracı"
+ ],
+ [
+  "mds",
+  "Media Descriptor Sidecar",
+  "Disk görüntüsü",
+  "Alcohol 120%'un mdf dosyasının izleme bilgisi dosyası.",
+  "Alcohol 120%, DAEMON Tools"
+ ],
+ [
+  "mdf",
+  "Media Disc Image File (Alcohol 120%); also SQL Server Master Database File",
+  "Disk görüntüsü",
+  "Alcohol 120%'un disk görüntüsü. SQL Server'da ise ana veritabanı dosyasıdır.",
+  "DAEMON Tools, Alcohol 120%; SQL Server için SQL Server Management Studio"
+ ],
+ [
+  "nrg",
+  "Nero Burning ROM image",
+  "Disk görüntüsü",
+  "Nero programının disk görüntüsü.",
+  "Nero, 7-Zip, DAEMON Tools, ImgBurn"
+ ],
+ [
+  "ccd",
+  "CloneCD Control file",
+  "Disk görüntüsü",
+  "CloneCD disk görüntüsü bilgi dosyası.",
+  "CloneCD, DAEMON Tools"
+ ],
+ [
+  "vhd",
+  "Virtual Hard Disk (also VHDL hardware source)",
+  "Disk görüntüsü",
+  "Microsoft sanal sabit disk dosyası. Bazı projelerde VHDL donanım kaynak dosyası da olabilir.",
+  "Windows Disk Yönetimi (bağla), Hyper-V, VirtualBox"
+ ],
+ [
+  "vhdx",
+  "Virtual Hard Disk version 2",
+  "Disk görüntüsü",
+  "Hyper-V'nin büyük kapasiteli sanal disk biçimi.",
+  "Hyper-V, Windows Disk Yönetimi, VirtualBox"
+ ],
+ [
+  "vmdk",
+  "Virtual Machine Disk",
+  "Disk görüntüsü",
+  "VMware sanal makine disk dosyası.",
+  "VMware Workstation, VirtualBox, 7-Zip"
+ ],
+ [
+  "vdi",
+  "Virtual Disk Image",
+  "Disk görüntüsü",
+  "VirtualBox sanal disk dosyası.",
+  "VirtualBox"
+ ],
+ [
+  "qcow2",
+  "QEMU Copy On Write version 2",
+  "Disk görüntüsü",
+  "QEMU/KVM sanal disk biçimi.",
+  "QEMU, virt-manager"
+ ],
+ [
+  "ova",
+  "Open Virtualization Appliance",
+  "Sanal makine",
+  "Sanal makineyi ve ayarlarını tek dosyada paketleyen açık biçim.",
+  "VirtualBox, VMware Workstation, VMware Player"
+ ],
+ [
+  "ovf",
+  "Open Virtualization Format",
+  "Sanal makine",
+  "Sanal makine tanımı için açık standart.",
+  "VirtualBox, VMware"
+ ],
+ [
+  "wim",
+  "Windows Imaging Format",
+  "Disk görüntüsü",
+  "Windows kurulum dosyalarını sıkıştırıp tutan Microsoft görüntü biçimi.",
+  "DISM, 7-Zip, Windows Kurulumu"
+ ],
+ [
+  "esd",
+  "Electronic Software Download",
+  "Disk görüntüsü",
+  "Windows güncelleştirmelerinde kullanılan sıkıştırılmış kurulum görüntüsü.",
+  "DISM, 7-Zip"
+ ],
+ [
+  "jar",
+  "Java Archive",
+  "Paket",
+  "Java sınıflarını ve kaynaklarını toplayan ZIP tabanlı paket. Çalıştırılabilir olabilir.",
+  "Java Runtime (java -jar), 7-Zip"
+ ],
+ [
+  "war",
+  "Web Application Archive",
+  "Paket",
+  "Java web uygulamasının dağıtım paketi.",
+  "Apache Tomcat, Jetty, 7-Zip"
+ ],
+ [
+  "ear",
+  "Enterprise Application Archive",
+  "Paket",
+  "Java kurumsal uygulamasının dağıtım paketi.",
+  "Java EE sunucuları, 7-Zip"
+ ],
+ [
+  "apk",
+  "Android Package Kit",
+  "Paket",
+  "Android uygulama kurulum dosyası. Kaynağı bilinmeyen apk dosyaları zararlı olabilir.",
+  "Android cihazlar, Android Studio, 7-Zip, APK Editor"
+ ],
+ [
+  "aab",
+  "Android App Bundle",
+  "Paket",
+  "Google Play'e yüklenen yayın biçimi. Doğrudan kurulamaz.",
+  "Android Studio, bundletool"
+ ],
+ [
+  "ipa",
+  "iOS App Store Package",
+  "Paket",
+  "iPhone ve iPad uygulama paketi.",
+  "iTunes, Apple Configurator, 7-Zip"
+ ],
+ [
+  "deb",
+  "Debian package",
+  "Paket",
+  "Debian, Ubuntu ve türevlerinin yazılım paketi.",
+  "dpkg, apt, GDebi, 7-Zip"
+ ],
+ [
+  "rpm",
+  "RPM Package Manager (originally Red Hat Package Manager)",
+  "Paket",
+  "Red Hat, Fedora ve SUSE'nin yazılım paketi.",
+  "rpm, dnf, 7-Zip"
+ ],
+ [
+  "pkg",
+  "Package",
+  "Paket",
+  "macOS ya da başka sistemlerin kurulum paketi.",
+  "macOS Yükleyici, 7-Zip"
+ ],
+ [
+  "snap",
+  "Snap package",
+  "Paket",
+  "Ubuntu'nun Snap yazılım paketi.",
+  "snap komutu"
+ ],
+ [
+  "msi",
+  "Microsoft Installer (Windows Installer package)",
+  "Kurulum",
+  "Windows Installer ile kurulan yazılım paketi.",
+  "Windows Installer (çift tıklayarak), msiexec, 7-Zip, Orca"
+ ],
+ [
+  "msix",
+  "MSIX (successor of MSI and APPX)",
+  "Kurulum",
+  "Modern Windows uygulama paketi. Microsoft Store ve kurumsal dağıtımda kullanılır.",
+  "Uygulama Yükleyici (App Installer), PowerShell Add-AppxPackage"
+ ],
+ [
+  "msp",
+  "Microsoft Patch (Windows Installer patch)",
+  "Kurulum",
+  "MSI ile kurulu yazılımı güncelleyen yama paketi.",
+  "Windows Installer, msiexec"
+ ],
+ [
+  "msu",
+  "Microsoft Update Standalone Package",
+  "Kurulum",
+  "Windows güncelleştirmelerinin çevrimdışı kurulum paketi.",
+  "Windows Update Bağımsız Yükleyicisi (wusa.exe)"
+ ],
+ [
+  "appx",
+  "Application Package (Windows)",
+  "Kurulum",
+  "Windows 8 ve sonrası evrensel uygulama paketi.",
+  "Uygulama Yükleyici (App Installer), PowerShell Add-AppxPackage"
+ ],
+ [
+  "nupkg",
+  "NuGet Package",
+  "Paket",
+  "NET kitaplık paketi.",
+  "NuGet, Visual Studio, 7-Zip"
+ ],
+ [
+  "whl",
+  "Wheel (Python package)",
+  "Paket",
+  "Python'un derlenmiş paket biçimi.",
+  "pip install"
+ ],
+ [
+  "gem",
+  "Gem (RubyGems package)",
+  "Paket",
+  "Ruby kitaplık paketi.",
+  "gem install"
+ ],
+ [
+  "vsix",
+  "Visual Studio Extension",
+  "Paket",
+  "Visual Studio ve VS Code eklenti paketi.",
+  "Visual Studio, Visual Studio Code"
+ ],
+ [
+  "crx",
+  "Chrome Extension",
+  "Paket",
+  "Chrome tarayıcı eklentisi paketi.",
+  "Chrome, Edge, 7-Zip"
+ ],
+ [
+  "xpi",
+  "Cross-Platform Install (XPInstall)",
+  "Paket",
+  "Firefox eklentisi paketi.",
+  "Firefox, 7-Zip"
+ ],
+ [
+  "torrent",
+  "Torrent (BitTorrent metadata)",
+  "Ağ",
+  "BitTorrent ağında dosya paylaşımı için parça bilgilerini tutan dosya.",
+  "qBittorrent, Transmission, uTorrent, Deluge"
+ ],
+ [
+  "exe",
+  "Executable",
+  "Çalıştırılabilir",
+  "Windows'ta çift tıklayınca çalışan program dosyası. Kaynağı bilinmeyen exe dosyalarını çalıştırmayın.",
+  "Windows, Wine (Linux/Mac). İçeriği 7-Zip veya Resource Hacker ile incelenebilir"
+ ],
+ [
+  "dll",
+  "Dynamic-Link Library",
+  "Sistem",
+  "Programların ortak kullandığı kod ve kaynak kitaplığı. Doğrudan çalıştırılmaz.",
+  "Programlar tarafından yüklenir. İnceleme için Dependencies, Dumpbin"
+ ],
+ [
+  "sys",
+  "System file (device driver)",
+  "Sistem",
+  "Windows çekirdek sürücüsü ya da sistem yapılandırma dosyası.",
+  "Windows tarafından yüklenir"
+ ],
+ [
+  "drv",
+  "Driver",
+  "Sistem",
+  "Aygıt sürücüsü dosyası.",
+  "Windows tarafından yüklenir"
+ ],
+ [
+  "ocx",
+  "OLE Control Extension",
+  "Sistem",
+  "ActiveX denetimi içeren kitaplık.",
+  "Windows (regsvr32 ile kaydedilir)"
+ ],
+ [
+  "scr",
+  "Screen saver",
+  "Sistem",
+  "Ekran koruyucu. Aslında bir çalıştırılabilir dosyadır, dikkat edilmelidir.",
+  "Windows, sağ tık menüsünde Yükle ve Test"
+ ],
+ [
+  "com",
+  "Command file",
+  "Çalıştırılabilir",
+  "DOS'un küçük program dosyası biçimi. Alan adı .com ile karıştırılabilir.",
+  "Windows komut istemi, DOSBox"
+ ],
+ [
+  "cpl",
+  "Control Panel Item",
+  "Sistem",
+  "Denetim Masası uygulaması.",
+  "Windows Denetim Masası"
+ ],
+ [
+  "lnk",
+  "Link (Windows shortcut)",
+  "Sistem",
+  "Başka bir dosya ya da klasöre işaret eden Windows kısayolu.",
+  "Windows Gezgini, LNK Explorer"
+ ],
+ [
+  "url",
+  "Uniform Resource Locator (Internet shortcut)",
+  "Sistem",
+  "İnternet adresine giden kısayol.",
+  "Varsayılan web tarayıcı, Not Defteri"
+ ],
+ [
+  "bat",
+  "Batch file",
+  "Betik",
+  "Komutları sırayla çalıştıran Windows toplu iş dosyası.",
+  "Komut İstemi, Not Defteri, Notepad++"
+ ],
+ [
+  "cmd",
+  "Command script",
+  "Betik",
+  "bat dosyasına benzer Windows komut dosyası.",
+  "Komut İstemi, Not Defteri"
+ ],
+ [
+  "ps1",
+  "PowerShell version 1 script (Windows PowerShell script)",
+  "Betik",
+  "PowerShell betik dosyası.",
+  "PowerShell, PowerShell ISE, Visual Studio Code"
+ ],
+ [
+  "psm1",
+  "PowerShell Module",
+  "Betik",
+  "PowerShell modül dosyası.",
+  "PowerShell"
+ ],
+ [
+  "psd1",
+  "PowerShell Data file",
+  "Betik",
+  "PowerShell modül bildirim dosyası.",
+  "PowerShell"
+ ],
+ [
+  "vbs",
+  "Visual Basic Script",
+  "Betik",
+  "VBScript dili ile yazılmış Windows betiği.",
+  "Windows Script Host (wscript.exe, cscript.exe), Not Defteri"
+ ],
+ [
+  "vbe",
+  "Visual Basic Script Encoded",
+  "Betik",
+  "Şifrelenmiş VBScript dosyası.",
+  "Windows Script Host"
+ ],
+ [
+  "jse",
+  "JScript Encoded",
+  "Betik",
+  "Şifrelenmiş JScript dosyası.",
+  "Windows Script Host"
+ ],
+ [
+  "wsf",
+  "Windows Script File",
+  "Betik",
+  "Birden çok betik dilini birleştiren Windows betik dosyası.",
+  "Windows Script Host"
+ ],
+ [
+  "reg",
+  "Registration entries (Windows Registry)",
+  "Sistem",
+  "Windows kayıt defterine eklenecek ya da dışa aktarılan girdileri içeren metin dosyası. Güvenmediğiniz kayıt dosyalarını çalıştırmayın.",
+  "Kayıt Defteri Düzenleyicisi (regedit), Not Defteri"
+ ],
+ [
+  "inf",
+  "Setup Information",
+  "Sistem",
+  "Sürücü ve yazılım kurulumunu tanımlayan Windows bilgi dosyası.",
+  "Windows (Yükle sağ tık menüsü), Not Defteri"
+ ],
+ [
+  "msc",
+  "Microsoft Saved Console",
+  "Sistem",
+  "Bilgisayar Yönetimi gibi Microsoft Yönetim Konsolu eklentileri.",
+  "Microsoft Yönetim Konsolu (mmc.exe)"
+ ],
+ [
+  "theme",
+  "Windows theme",
+  "Sistem",
+  "Windows tema dosyası (renk, duvar kağıdı, sesler).",
+  "Windows Kişiselleştirme"
+ ],
+ [
+  "rdp",
+  "Remote Desktop Protocol connection",
+  "Sistem",
+  "Uzak Masaüstü bağlantı ayarları dosyası.",
+  "Uzak Masaüstü Bağlantısı (mstsc.exe)"
+ ],
+ [
+  "efi",
+  "Extensible Firmware Interface application",
+  "Sistem",
+  "UEFI önyükleme uygulaması.",
+  "UEFI Firmware"
+ ],
+ [
+  "sh",
+  "Shell script",
+  "Betik",
+  "Unix/Linux kabuk betiği.",
+  "bash, zsh, Git Bash, WSL, Not Defteri"
+ ],
+ [
+  "elf",
+  "Executable and Linkable Format",
+  "Çalıştırılabilir",
+  "Linux ve Unix sistemlerinin çalıştırılabilir ve kitaplık biçimi.",
+  "Linux, readelf, objdump"
+ ],
+ [
+  "so",
+  "Shared Object",
+  "Sistem",
+  "Linux paylaşımlı kitaplığı. Windows dll karşılığıdır.",
+  "Linux dinamik yükleyici"
+ ],
+ [
+  "dylib",
+  "Dynamic Library",
+  "Sistem",
+  "macOS dinamik kitaplığı.",
+  "macOS"
+ ],
+ [
+  "a",
+  "Archive (static library)",
+  "Derleme",
+  "Unix'te statik kitaplık arşivi.",
+  "ar, GCC, Clang"
+ ],
+ [
+  "lib",
+  "Library (static or import library)",
+  "Derleme",
+  "Statik ya da içe aktarma kitaplığı (Windows).",
+  "Visual Studio bağlayıcısı (link.exe)"
+ ],
+ [
+  "o",
+  "Object file",
+  "Derleme",
+  "Derleyicinin ürettiği, henüz bağlanmamış nesne dosyası.",
+  "GCC, Clang, objdump"
+ ],
+ [
+  "ko",
+  "Kernel Object",
+  "Sistem",
+  "Linux çekirdek modülü.",
+  "insmod, modprobe"
+ ],
+ [
+  "pdb",
+  "Program Database",
+  "Derleme",
+  "Visual Studio'nun hata ayıklama sembolleri dosyası.",
+  "Visual Studio, WinDbg"
+ ],
+ [
+  "manifest",
+  "Application manifest",
+  "Sistem",
+  "Windows uygulamasının sürüm, izin ve bağımlılık bildirimi (XML).",
+  "Not Defteri, Visual Studio"
+ ],
+ [
+  "mui",
+  "Multilingual User Interface",
+  "Sistem",
+  "Windows dil kaynakları dosyası.",
+  "Windows"
+ ],
+ [
+  "nls",
+  "National Language Support",
+  "Sistem",
+  "Windows ulusal dil desteği tablosu.",
+  "Windows"
+ ],
+ [
+  "tmp",
+  "Temporary file",
+  "Geçici",
+  "Programların geçici olarak oluşturduğu dosya. Çoğunlukla silinebilir.",
+  "İçeriğe bağlı. Not Defteri ile bakılabilir"
+ ],
+ [
+  "bak",
+  "Backup",
+  "Yedek",
+  "Yedek kopya dosyası.",
+  "İçeriğe bağlı. Uzantıyı silip özgün programla açın"
+ ],
+ [
+  "old",
+  "Old version backup",
+  "Yedek",
+  "Eski sürüm yedeği.",
+  "İçeriğe bağlı"
+ ],
+ [
+  "swp",
+  "Swap file (Vim)",
+  "Geçici",
+  "Vim düzenleyicisinin düzenleme sırasındaki geçici takas dosyası.",
+  "Vim"
+ ],
+ [
+  "crdownload",
+  "Chrome Download (partial)",
+  "Geçici",
+  "Chrome'da yarım kalan indirme.",
+  "Chrome (indirmeyi sürdürür)"
+ ],
+ [
+  "part",
+  "Partial download",
+  "Geçici",
+  "Tamamlanmamış indirme.",
+  "Firefox, torrent istemcileri"
+ ],
+ [
+  "dmp",
+  "Dump file",
+  "Sistem",
+  "Bellek ya da çökme dökümü.",
+  "WinDbg, Visual Studio"
+ ],
+ [
+  "mdmp",
+  "Mini dump",
+  "Sistem",
+  "Çökme anında kaydedilen küçük bellek dökümü.",
+  "WinDbg, Visual Studio"
+ ],
+ [
+  "etl",
+  "Event Trace Log",
+  "Sistem",
+  "Windows olay izleme günlüğü.",
+  "Windows Performance Analyzer, Olay Görüntüleyicisi"
+ ],
+ [
+  "evtx",
+  "Windows Event Log (XML)",
+  "Sistem",
+  "Windows olay günlüğü.",
+  "Olay Görüntüleyicisi (eventvwr)"
+ ],
+ [
+  "evt",
+  "Event Log",
+  "Sistem",
+  "Eski Windows olay günlüğü.",
+  "Olay Görüntüleyicisi"
+ ],
+ [
+  "cat",
+  "Security Catalog",
+  "Güvenlik",
+  "Dosya imza özetlerini tutan Windows katalog dosyası.",
+  "Windows (sağ tık, Özellikler, Dijital İmzalar)"
+ ],
+ [
+  "cer",
+  "Certificate",
+  "Güvenlik",
+  "Genel sertifika dosyası.",
+  "Windows Sertifika Görüntüleyici, tarayıcılar"
+ ],
+ [
+  "crt",
+  "Certificate",
+  "Güvenlik",
+  "Sertifika dosyası.",
+  "Windows Sertifika Görüntüleyici, OpenSSL"
+ ],
+ [
+  "pem",
+  "Privacy-Enhanced Mail",
+  "Güvenlik",
+  "Base64 kodlu sertifika ya da anahtar dosyası.",
+  "OpenSSL, Not Defteri"
+ ],
+ [
+  "der",
+  "Distinguished Encoding Rules",
+  "Güvenlik",
+  "İkili kodlu sertifika dosyası.",
+  "Windows Sertifika Görüntüleyici, OpenSSL"
+ ],
+ [
+  "pfx",
+  "Personal Information Exchange",
+  "Güvenlik",
+  "Sertifika ve özel anahtarı parolayla koruyarak taşıyan paket.",
+  "Windows Sertifika Yöneticisi, OpenSSL"
+ ],
+ [
+  "p12",
+  "PKCS #12 (Public-Key Cryptography Standards #12)",
+  "Güvenlik",
+  "pfx ile aynı biçim. Sertifika ve özel anahtar paketi.",
+  "Windows Sertifika Yöneticisi, OpenSSL, Keychain"
+ ],
+ [
+  "p7b",
+  "PKCS #7 Binary",
+  "Güvenlik",
+  "Sertifika zinciri paketi.",
+  "Windows Sertifika Yöneticisi, OpenSSL"
+ ],
+ [
+  "csr",
+  "Certificate Signing Request",
+  "Güvenlik",
+  "Sertifika yetkilisine gönderilen imza isteği.",
+  "OpenSSL, Not Defteri"
+ ],
+ [
+  "gpg",
+  "GNU Privacy Guard",
+  "Güvenlik",
+  "GnuPG ile şifrelenmiş dosya ya da anahtar.",
+  "Gpg4win, Kleopatra, gpg"
+ ],
+ [
+  "pgp",
+  "Pretty Good Privacy",
+  "Güvenlik",
+  "PGP ile şifrelenmiş dosya ya da anahtar.",
+  "Gpg4win, Kleopatra, PGP Desktop"
+ ],
+ [
+  "asc",
+  "ASCII armored",
+  "Güvenlik",
+  "PGP anahtar ya da imza verisini metin olarak taşıyan dosya.",
+  "Gpg4win, Kleopatra, Not Defteri"
+ ],
+ [
+  "sig",
+  "Signature",
+  "Güvenlik",
+  "Dijital imza dosyası.",
+  "Gpg4win, GnuPG"
+ ],
+ [
+  "kdbx",
+  "KeePass Database",
+  "Güvenlik",
+  "KeePass 2 şifre veritabanı.",
+  "KeePass, KeePassXC, Strongbox, KeePassDX"
+ ],
+ [
+  "ppk",
+  "PuTTY Private Key",
+  "Güvenlik",
+  "PuTTY ve WinSCP için SSH özel anahtarı.",
+  "PuTTY, PuTTYgen, WinSCP"
+ ],
+ [
+  "jks",
+  "Java KeyStore",
+  "Güvenlik",
+  "Java anahtar ve sertifika deposu.",
+  "keytool, KeyStore Explorer"
+ ],
+ [
+  "crc",
+  "Cyclic Redundancy Check",
+  "Sistem",
+  "CRC sağlama toplamı dosyası.",
+  "7-Zip, HashCheck, Not Defteri"
+ ],
+ [
+  "sfv",
+  "Simple File Verification",
+  "Sistem",
+  "Dosya bütünlüğü için CRC32 listesi.",
+  "QuickSFV, 7-Zip"
+ ],
+ [
+  "md5",
+  "Message-Digest algorithm 5",
+  "Sistem",
+  "MD5 özet değeri içeren sağlama dosyası.",
+  "HashCheck, 7-Zip, certutil, Not Defteri"
+ ],
+ [
+  "sha1",
+  "Secure Hash Algorithm 1",
+  "Sistem",
+  "SHA-1 özet değeri içeren sağlama dosyası.",
+  "HashCheck, 7-Zip, certutil"
+ ],
+ [
+  "sha256",
+  "Secure Hash Algorithm 256-bit",
+  "Sistem",
+  "SHA-256 özet değeri içeren sağlama dosyası.",
+  "HashCheck, 7-Zip, certutil"
+ ],
+ [
+  "par2",
+  "Parity Archive volume set 2",
+  "Sistem",
+  "Bozulmuş arşiv parçalarını onarmak için eşlik verisi.",
+  "QuickPar, MultiPar, par2cmdline"
+ ],
+ [
+  "c",
+  "C source file",
+  "Kaynak kod",
+  "C programlama dili kaynak dosyası.",
+  "Visual Studio, Visual Studio Code, Code::Blocks, CLion, Notepad++, GCC ve Clang ile derlenir"
+ ],
+ [
+  "h",
+  "Header file",
+  "Kaynak kod",
+  "C, C++ ve Objective-C başlık dosyası. İşlev ve tür bildirimlerini içerir.",
+  "Visual Studio, Visual Studio Code, CLion, Notepad++"
+ ],
+ [
+  "cpp",
+  "C Plus Plus source file",
+  "Kaynak kod",
+  "C++ programlama dili kaynak dosyası.",
+  "Visual Studio, Visual Studio Code, CLion, Code::Blocks, Notepad++"
+ ],
+ [
+  "cc",
+  "C++ source file",
+  "Kaynak kod",
+  "C++ kaynak dosyası için alternatif uzantı.",
+  "Visual Studio Code, CLion, Notepad++"
+ ],
+ [
+  "cxx",
+  "C++ source file",
+  "Kaynak kod",
+  "C++ kaynak dosyası için alternatif uzantı.",
+  "Visual Studio Code, CLion, Notepad++"
+ ],
+ [
+  "hpp",
+  "C++ Header file",
+  "Kaynak kod",
+  "C++ başlık dosyası.",
+  "Visual Studio, Visual Studio Code, CLion"
+ ],
+ [
+  "ino",
+  "Arduino sketch",
+  "Kaynak kod",
+  "Arduino taslak (sketch) dosyası.",
+  "Arduino IDE, PlatformIO, Visual Studio Code"
+ ],
+ [
+  "cs",
+  "C Sharp source file",
+  "Kaynak kod",
+  "C# programlama dili kaynak dosyası.",
+  "Visual Studio, Visual Studio Code, JetBrains Rider"
+ ],
+ [
+  "vb",
+  "Visual Basic source file",
+  "Kaynak kod",
+  "Visual Basic .NET kaynak dosyası.",
+  "Visual Studio"
+ ],
+ [
+  "fs",
+  "F Sharp source file",
+  "Kaynak kod",
+  "F# programlama dili kaynak dosyası.",
+  "Visual Studio, Visual Studio Code, JetBrains Rider"
+ ],
+ [
+  "java",
+  "Java source file",
+  "Kaynak kod",
+  "Java programlama dili kaynak dosyası.",
+  "IntelliJ IDEA, Eclipse, NetBeans, Visual Studio Code"
+ ],
+ [
+  "class",
+  "Java class file (compiled bytecode)",
+  "Derleme",
+  "Derlenmiş Java bayt kodu.",
+  "Java Runtime, JD-GUI, IntelliJ IDEA"
+ ],
+ [
+  "kt",
+  "Kotlin source file",
+  "Kaynak kod",
+  "Kotlin programlama dili kaynak dosyası.",
+  "IntelliJ IDEA, Android Studio"
+ ],
+ [
+  "scala",
+  "Scala (Scalable Language) source file",
+  "Kaynak kod",
+  "Scala dili kaynak dosyası.",
+  "IntelliJ IDEA, Visual Studio Code (Metals)"
+ ],
+ [
+  "groovy",
+  "Groovy source file",
+  "Kaynak kod",
+  "Apache Groovy dili kaynak dosyası.",
+  "IntelliJ IDEA, Eclipse"
+ ],
+ [
+  "py",
+  "Python source file",
+  "Kaynak kod",
+  "Python programlama dili betiği.",
+  "Python (IDLE), Visual Studio Code, PyCharm, Notepad++, Jupyter"
+ ],
+ [
+  "pyc",
+  "Python Compiled bytecode",
+  "Derleme",
+  "Python'un derlenmiş bayt kodu önbelleği.",
+  "Python yorumlayıcısı"
+ ],
+ [
+  "pyw",
+  "Python Windowed script",
+  "Kaynak kod",
+  "Konsol penceresi açmadan çalışan Python betiği.",
+  "pythonw.exe, Visual Studio Code"
+ ],
+ [
+  "pyd",
+  "Python Dynamic module",
+  "Derleme",
+  "Python için DLL biçiminde yazılmış uzantı modülü.",
+  "Python"
+ ],
+ [
+  "ipynb",
+  "IPython Notebook",
+  "Kaynak kod",
+  "Kod, metin ve çıktıyı birleştiren Jupyter not defteri.",
+  "Jupyter Notebook, JupyterLab, Visual Studio Code, Google Colab"
+ ],
+ [
+  "rb",
+  "Ruby source file",
+  "Kaynak kod",
+  "Ruby programlama dili kaynak dosyası.",
+  "RubyMine, Visual Studio Code, ruby komutu"
+ ],
+ [
+  "erb",
+  "Embedded Ruby template",
+  "Kaynak kod",
+  "Ruby on Rails gömülü şablon dosyası.",
+  "Visual Studio Code, RubyMine"
+ ],
+ [
+  "php",
+  "PHP: Hypertext Preprocessor (originally Personal Home Page)",
+  "Kaynak kod",
+  "Sunucu tarafı PHP programlama dili dosyası.",
+  "PhpStorm, Visual Studio Code, Notepad++, XAMPP ile çalıştırılır"
+ ],
+ [
+  "pl",
+  "Perl (Practical Extraction and Report Language); also Prolog",
+  "Kaynak kod",
+  "Perl betiği. Aynı uzantı Prolog için de kullanılır.",
+  "Strawberry Perl, Notepad++, Visual Studio Code"
+ ],
+ [
+  "pm",
+  "Perl Module",
+  "Kaynak kod",
+  "Perl modül dosyası.",
+  "Strawberry Perl, Notepad++"
+ ],
+ [
+  "lua",
+  "Lua (Portuguese for moon)",
+  "Kaynak kod",
+  "Lua betik dili dosyası. Oyunlarda yaygındır.",
+  "ZeroBrane Studio, Visual Studio Code, Notepad++"
+ ],
+ [
+  "r",
+  "R language script",
+  "Kaynak kod",
+  "İstatistik ve veri analizi için R betiği.",
+  "RStudio, Visual Studio Code"
+ ],
+ [
+  "rmd",
+  "R Markdown",
+  "Kaynak kod",
+  "R kodu ile Markdown metni birleştiren belge.",
+  "RStudio"
+ ],
+ [
+  "go",
+  "Go source file (Golang)",
+  "Kaynak kod",
+  "Go programlama dili kaynak dosyası.",
+  "GoLand, Visual Studio Code, go komutu"
+ ],
+ [
+  "rs",
+  "Rust source file",
+  "Kaynak kod",
+  "Rust programlama dili kaynak dosyası.",
+  "Visual Studio Code (rust-analyzer), RustRover, cargo"
+ ],
+ [
+  "swift",
+  "Swift source file",
+  "Kaynak kod",
+  "Apple'ın Swift dili kaynak dosyası.",
+  "Xcode, Visual Studio Code"
+ ],
+ [
+  "m",
+  "Objective-C implementation file; also MATLAB script",
+  "Kaynak kod",
+  "Objective-C kaynak dosyası ya da MATLAB betiği.",
+  "Xcode, MATLAB, GNU Octave"
+ ],
+ [
+  "dart",
+  "Dart source file",
+  "Kaynak kod",
+  "Dart dili kaynak dosyası. Flutter ile kullanılır.",
+  "Android Studio, Visual Studio Code"
+ ],
+ [
+  "js",
+  "JavaScript",
+  "Kaynak kod",
+  "JavaScript programlama dili dosyası.",
+  "Visual Studio Code, Notepad++, WebStorm, Node.js, tarayıcılar"
+ ],
+ [
+  "mjs",
+  "Module JavaScript",
+  "Kaynak kod",
+  "ES modülü olarak çalışan JavaScript dosyası.",
+  "Visual Studio Code, Node.js"
+ ],
+ [
+  "cjs",
+  "CommonJS JavaScript",
+  "Kaynak kod",
+  "CommonJS modülü olarak çalışan JavaScript dosyası.",
+  "Visual Studio Code, Node.js"
+ ],
+ [
+  "jsx",
+  "JavaScript XML",
+  "Kaynak kod",
+  "React bileşenlerinde HTML benzeri sözdizimi içeren JavaScript.",
+  "Visual Studio Code, WebStorm"
+ ],
+ [
+  "tsx",
+  "TypeScript XML",
+  "Kaynak kod",
+  "JSX içeren TypeScript dosyası.",
+  "Visual Studio Code, WebStorm"
+ ],
+ [
+  "coffee",
+  "CoffeeScript",
+  "Kaynak kod",
+  "JavaScript'e derlenen CoffeeScript dosyası.",
+  "Visual Studio Code, Atom"
+ ],
+ [
+  "html",
+  "HyperText Markup Language",
+  "Web",
+  "Web sayfası yapısı için işaretleme dili.",
+  "Tüm web tarayıcıları, Visual Studio Code, Notepad++"
+ ],
+ [
+  "htm",
+  "HyperText Markup Language",
+  "Web",
+  "html ile aynı biçim. Üç harfli eski uzantı.",
+  "Tüm web tarayıcıları, Notepad++"
+ ],
+ [
+  "xhtml",
+  "Extensible HyperText Markup Language",
+  "Web",
+  "XML kurallarına uyan HTML sürümü.",
+  "Web tarayıcıları, Visual Studio Code"
+ ],
+ [
+  "css",
+  "Cascading Style Sheets",
+  "Web",
+  "Web sayfalarının görünümünü tanımlayan stil sayfası.",
+  "Visual Studio Code, Notepad++, WebStorm"
+ ],
+ [
+  "scss",
+  "Sassy CSS",
+  "Web",
+  "Sass'ın CSS uyumlu sözdizimi. Derlenerek CSS üretir.",
+  "Visual Studio Code, WebStorm"
+ ],
+ [
+  "sass",
+  "Syntactically Awesome Style Sheets",
+  "Web",
+  "Girintili sözdizimli Sass stil dosyası.",
+  "Visual Studio Code, WebStorm"
+ ],
+ [
+  "less",
+  "Leaner Style Sheets",
+  "Web",
+  "CSS'e derlenen Less stil dosyası.",
+  "Visual Studio Code, WebStorm"
+ ],
+ [
+  "asp",
+  "Active Server Pages",
+  "Web",
+  "Klasik ASP sunucu sayfası.",
+  "IIS, Visual Studio, Notepad++"
+ ],
+ [
+  "aspx",
+  "Active Server Pages Extended",
+  "Web",
+  "ASP.NET Web Forms sayfası.",
+  "Visual Studio, IIS"
+ ],
+ [
+  "jsp",
+  "JavaServer Pages",
+  "Web",
+  "Java tabanlı sunucu sayfası.",
+  "Eclipse, IntelliJ IDEA, Apache Tomcat"
+ ],
+ [
+  "cshtml",
+  "C Sharp HTML (Razor)",
+  "Web",
+  "ASP.NET Razor C# şablon dosyası.",
+  "Visual Studio, Visual Studio Code"
+ ],
+ [
+  "vue",
+  "Vue single-file component",
+  "Web",
+  "Vue.js tek dosyalı bileşen.",
+  "Visual Studio Code, WebStorm"
+ ],
+ [
+  "map",
+  "Source map (also game map)",
+  "Web",
+  "JavaScript ve CSS için kaynak harita dosyası. Bazı oyunlarda harita dosyasıdır.",
+  "Tarayıcı geliştirici araçları"
+ ],
+ [
+  "webmanifest",
+  "Web App Manifest",
+  "Web",
+  "Web uygulamasının simge ve ad bilgisini tanımlayan JSON dosyası.",
+  "Visual Studio Code, tarayıcılar"
+ ],
+ [
+  "rss",
+  "Really Simple Syndication",
+  "Web",
+  "Web sitesi haber akışı.",
+  "Feedly, Thunderbird, Inoreader"
+ ],
+ [
+  "atom",
+  "Atom Syndication Format",
+  "Web",
+  "RSS'e benzer haber akışı biçimi.",
+  "Feedly, Thunderbird"
+ ],
+ [
+  "opml",
+  "Outline Processor Markup Language",
+  "Web",
+  "Haber akışı abonelik listelerini taşıyan XML dosyası.",
+  "Feedly, Inoreader, Thunderbird"
+ ],
+ [
+  "har",
+  "HTTP Archive",
+  "Web",
+  "Tarayıcının ağ isteklerini kaydeden JSON dosyası.",
+  "Chrome DevTools, Firefox, HAR Analyzer"
+ ],
+ [
+  "hs",
+  "Haskell source file",
+  "Kaynak kod",
+  "Haskell programlama dili kaynak dosyası.",
+  "Visual Studio Code, GHC"
+ ],
+ [
+  "ml",
+  "Meta Language (OCaml/ML source)",
+  "Kaynak kod",
+  "OCaml ve ML ailesi kaynak dosyası.",
+  "Visual Studio Code, Emacs"
+ ],
+ [
+  "clj",
+  "Clojure source file",
+  "Kaynak kod",
+  "Clojure programlama dili kaynak dosyası.",
+  "IntelliJ IDEA (Cursive), Visual Studio Code"
+ ],
+ [
+  "erl",
+  "Erlang source file",
+  "Kaynak kod",
+  "Erlang programlama dili kaynak dosyası.",
+  "Visual Studio Code, Emacs"
+ ],
+ [
+  "ex",
+  "Elixir source file",
+  "Kaynak kod",
+  "Elixir programlama dili kaynak dosyası.",
+  "Visual Studio Code, Emacs"
+ ],
+ [
+  "elm",
+  "Elm source file",
+  "Kaynak kod",
+  "Elm programlama dili kaynak dosyası.",
+  "Visual Studio Code"
+ ],
+ [
+  "lisp",
+  "List Processing source file",
+  "Kaynak kod",
+  "Lisp programlama dili kaynak dosyası.",
+  "Emacs, SBCL, Visual Studio Code"
+ ],
+ [
+  "el",
+  "Emacs Lisp",
+  "Kaynak kod",
+  "Emacs yapılandırma ve eklenti dili dosyası.",
+  "Emacs"
+ ],
+ [
+  "scm",
+  "Scheme source file",
+  "Kaynak kod",
+  "Scheme programlama dili kaynak dosyası.",
+  "DrRacket, Emacs"
+ ],
+ [
+  "asm",
+  "Assembly source file",
+  "Kaynak kod",
+  "Makine diline çok yakın assembly kaynak dosyası.",
+  "NASM, MASM, Visual Studio Code, Notepad++"
+ ],
+ [
+  "s",
+  "Assembly source file (Unix)",
+  "Kaynak kod",
+  "Unix tarzı assembly kaynak dosyası.",
+  "GCC, Visual Studio Code"
+ ],
+ [
+  "nim",
+  "Nim source file",
+  "Kaynak kod",
+  "Nim dili kaynak dosyası.",
+  "Visual Studio Code"
+ ],
+ [
+  "zig",
+  "Zig source file",
+  "Kaynak kod",
+  "Zig dili kaynak dosyası.",
+  "Visual Studio Code"
+ ],
+ [
+  "v",
+  "Verilog source file (also V language, Coq)",
+  "Kaynak kod",
+  "Verilog donanım tanım dili dosyası. Aynı uzantı V dili ve Coq için de kullanılır.",
+  "Vivado, ModelSim, Visual Studio Code"
+ ],
+ [
+  "sv",
+  "SystemVerilog source file",
+  "Kaynak kod",
+  "SystemVerilog donanım tanım dili dosyası.",
+  "Vivado, ModelSim, Visual Studio Code"
+ ],
+ [
+  "vhdl",
+  "VHSIC Hardware Description Language",
+  "Kaynak kod",
+  "VHDL donanım tanım dili dosyası.",
+  "Vivado, ModelSim, Visual Studio Code"
+ ],
+ [
+  "sql",
+  "Structured Query Language",
+  "Kaynak kod",
+  "Veritabanı sorgu ve komut dosyası.",
+  "SQL Server Management Studio, DBeaver, MySQL Workbench, pgAdmin, Not Defteri"
+ ],
+ [
+  "tcl",
+  "Tool Command Language",
+  "Kaynak kod",
+  "Tcl betik dili dosyası.",
+  "tclsh, Notepad++"
+ ],
+ [
+  "awk",
+  "Aho, Weinberger and Kernighan",
+  "Kaynak kod",
+  "AWK metin işleme betiği.",
+  "awk komutu, Git Bash, WSL"
+ ],
+ [
+  "sed",
+  "Stream Editor",
+  "Kaynak kod",
+  "Sed akış düzenleyici komut dosyası.",
+  "sed komutu, Git Bash"
+ ],
+ [
+  "f",
+  "Fortran source file",
+  "Kaynak kod",
+  "Fortran bilimsel hesaplama dili dosyası.",
+  "Visual Studio Code, Intel oneAPI"
+ ],
+ [
+  "f90",
+  "Fortran 90 source file",
+  "Kaynak kod",
+  "Fortran 90 kaynak dosyası.",
+  "Visual Studio Code, gfortran"
+ ],
+ [
+  "pas",
+  "Pascal source file",
+  "Kaynak kod",
+  "Pascal ve Delphi kaynak dosyası.",
+  "Delphi, Lazarus, Free Pascal"
+ ],
+ [
+  "dpr",
+  "Delphi Project",
+  "Proje",
+  "Delphi proje ana dosyası.",
+  "Delphi"
+ ],
+ [
+  "dfm",
+  "Delphi Form",
+  "Kaynak kod",
+  "Delphi form tanımı.",
+  "Delphi"
+ ],
+ [
+  "cbl",
+  "Common Business-Oriented Language",
+  "Kaynak kod",
+  "COBOL kaynak dosyası.",
+  "GnuCOBOL, Visual Studio Code"
+ ],
+ [
+  "ada",
+  "Ada source file",
+  "Kaynak kod",
+  "Ada programlama dili kaynak dosyası.",
+  "GNAT Studio, Visual Studio Code"
+ ],
+ [
+  "d",
+  "D source file",
+  "Kaynak kod",
+  "D programlama dili kaynak dosyası.",
+  "Visual Studio Code"
+ ],
+ [
+  "jl",
+  "Julia source file",
+  "Kaynak kod",
+  "Julia programlama dili kaynak dosyası.",
+  "Visual Studio Code, Jupyter"
+ ],
+ [
+  "sol",
+  "Solidity source file",
+  "Kaynak kod",
+  "Ethereum akıllı sözleşme dili dosyası.",
+  "Remix IDE, Visual Studio Code"
+ ],
+ [
+  "wasm",
+  "WebAssembly",
+  "Derleme",
+  "Tarayıcılarda çalışan ikili bayt kodu biçimi.",
+  "Web tarayıcıları, wasmtime, Node.js"
+ ],
+ [
+  "wat",
+  "WebAssembly Text format",
+  "Kaynak kod",
+  "WebAssembly'nin okunabilir metin biçimi.",
+  "Visual Studio Code, wabt"
+ ],
+ [
+  "au3",
+  "AutoIt version 3 script",
+  "Kaynak kod",
+  "AutoIt betiği. Windows otomasyonu için.",
+  "AutoIt, SciTE"
+ ],
+ [
+  "ahk",
+  "AutoHotkey script",
+  "Kaynak kod",
+  "AutoHotkey kısayol ve otomasyon betiği.",
+  "AutoHotkey, Not Defteri"
+ ],
+ [
+  "cmake",
+  "CMake script",
+  "Derleme",
+  "CMake yapı betiği.",
+  "CMake, Visual Studio Code, CLion"
+ ],
+ [
+  "mk",
+  "Makefile fragment",
+  "Derleme",
+  "Make yapı kuralları dosyası.",
+  "make, Visual Studio Code"
+ ],
+ [
+  "gradle",
+  "Gradle build script",
+  "Derleme",
+  "Gradle derleme betiği.",
+  "IntelliJ IDEA, Android Studio"
+ ],
+ [
+  "sln",
+  "Solution (Visual Studio)",
+  "Proje",
+  "Visual Studio çözüm dosyası. Birden çok projeyi toplar.",
+  "Visual Studio, JetBrains Rider"
+ ],
+ [
+  "csproj",
+  "C Sharp Project",
+  "Proje",
+  "Visual Studio C# proje dosyası.",
+  "Visual Studio, Visual Studio Code, Rider"
+ ],
+ [
+  "vcxproj",
+  "Visual C++ Project (XML)",
+  "Proje",
+  "Visual Studio C++ proje dosyası.",
+  "Visual Studio"
+ ],
+ [
+  "vbproj",
+  "Visual Basic Project",
+  "Proje",
+  "Visual Studio VB proje dosyası.",
+  "Visual Studio"
+ ],
+ [
+  "fsproj",
+  "F Sharp Project",
+  "Proje",
+  "F# proje dosyası.",
+  "Visual Studio, Rider"
+ ],
+ [
+  "props",
+  "MSBuild Properties",
+  "Proje",
+  "MSBuild özellik dosyası.",
+  "Visual Studio, Not Defteri"
+ ],
+ [
+  "targets",
+  "MSBuild Targets",
+  "Proje",
+  "MSBuild hedef dosyası.",
+  "Visual Studio, Not Defteri"
+ ],
+ [
+  "pro",
+  "Qt Project file (also Prolog)",
+  "Proje",
+  "Qt proje dosyası. Aynı uzantı Prolog için de kullanılır.",
+  "Qt Creator, SWI-Prolog"
+ ],
+ [
+  "qml",
+  "Qt Modeling Language",
+  "Kaynak kod",
+  "Qt Quick arayüz tanım dili dosyası.",
+  "Qt Creator, Visual Studio Code"
+ ],
+ [
+  "ui",
+  "User Interface (Qt Designer)",
+  "Kaynak kod",
+  "Qt Designer arayüz tanım dosyası (XML).",
+  "Qt Designer, Qt Creator"
+ ],
+ [
+  "rc",
+  "Resource script",
+  "Kaynak kod",
+  "Windows kaynak betiği. Simge, menü ve sürüm bilgisi içerir.",
+  "Visual Studio, Not Defteri, rc.exe, windres"
+ ],
+ [
+  "res",
+  "Resource (compiled)",
+  "Derleme",
+  "Derlenmiş Windows kaynak dosyası.",
+  "Resource Hacker, Visual Studio"
+ ],
+ [
+  "resx",
+  "XML Resource",
+  "Kaynak kod",
+  ".NET XML kaynak dosyası.",
+  "Visual Studio"
+ ],
+ [
+  "def",
+  "Definition file",
+  "Derleme",
+  "Modül dışa aktarma tanımı.",
+  "Visual Studio, Not Defteri"
+ ],
+ [
+  "idl",
+  "Interface Definition Language",
+  "Kaynak kod",
+  "Arayüz tanım dili dosyası.",
+  "Visual Studio, midl.exe"
+ ],
+ [
+  "proto",
+  "Protocol Buffers",
+  "Kaynak kod",
+  "Google Protocol Buffers veri şeması.",
+  "Visual Studio Code, protoc"
+ ],
+ [
+  "graphql",
+  "GraphQL schema or query",
+  "Kaynak kod",
+  "GraphQL şema ve sorgu dosyası.",
+  "Visual Studio Code, GraphQL Playground"
+ ],
+ [
+  "gitignore",
+  "Git ignore list",
+  "Yapılandırma",
+  "Git'in izlemeyeceği dosya desenlerini içeren liste.",
+  "Not Defteri, Visual Studio Code"
+ ],
+ [
+  "dockerfile",
+  "Dockerfile",
+  "Yapılandırma",
+  "Docker imaj oluşturma tarifi.",
+  "Docker, Visual Studio Code"
+ ],
+ [
+  "tf",
+  "Terraform configuration",
+  "Yapılandırma",
+  "Terraform altyapı tanım dosyası.",
+  "Visual Studio Code, terraform"
+ ],
+ [
+  "lock",
+  "Lock file",
+  "Yapılandırma",
+  "Bağımlılık sürüm kilidi ya da kullanım kilidi.",
+  "Not Defteri, paket yöneticisi"
+ ],
+ [
+  "json",
+  "JavaScript Object Notation",
+  "Veri",
+  "Anahtar/değer yapılı hafif ve yaygın veri değişim biçimi.",
+  "Visual Studio Code, Notepad++, Not Defteri, web tarayıcıları, Postman"
+ ],
+ [
+  "jsonl",
+  "JSON Lines",
+  "Veri",
+  "Her satırında ayrı bir JSON nesnesi bulunan dosya.",
+  "Visual Studio Code, Not Defteri, jq"
+ ],
+ [
+  "geojson",
+  "Geographic JSON",
+  "Veri",
+  "Coğrafi konum verisini JSON olarak saklayan biçim.",
+  "QGIS, geojson.io, Visual Studio Code"
+ ],
+ [
+  "xml",
+  "Extensible Markup Language",
+  "Veri",
+  "Yapılandırılmış veri ve belge saklamak için genişletilebilir işaretleme dili.",
+  "Not Defteri, Notepad++, Visual Studio Code, web tarayıcıları, Excel"
+ ],
+ [
+  "xsd",
+  "XML Schema Definition",
+  "Veri",
+  "XML belgelerinin yapısını tanımlayan şema.",
+  "Visual Studio, Visual Studio Code, Oxygen XML"
+ ],
+ [
+  "xsl",
+  "Extensible Stylesheet Language",
+  "Veri",
+  "XML dönüşümü ve biçimlendirmesi için stil sayfası.",
+  "Visual Studio, Oxygen XML"
+ ],
+ [
+  "xslt",
+  "Extensible Stylesheet Language Transformations",
+  "Veri",
+  "XML belgesini başka bir biçime dönüştüren stil sayfası.",
+  "Visual Studio, Oxygen XML"
+ ],
+ [
+  "dtd",
+  "Document Type Definition",
+  "Veri",
+  "XML/SGML belge yapısı tanımı.",
+  "Visual Studio Code, Oxygen XML"
+ ],
+ [
+  "yaml",
+  "YAML Ain't Markup Language (originally Yet Another Markup Language)",
+  "Veri",
+  "Girintiye dayalı, okunabilir veri ve yapılandırma biçimi.",
+  "Visual Studio Code, Notepad++, Not Defteri"
+ ],
+ [
+  "yml",
+  "YAML Ain't Markup Language",
+  "Veri",
+  "yaml ile aynıdır. Üç harfli kısa uzantı.",
+  "Visual Studio Code, Notepad++, Not Defteri"
+ ],
+ [
+  "toml",
+  "Tom's Obvious, Minimal Language",
+  "Yapılandırma",
+  "Okunması kolay yapılandırma dili.",
+  "Visual Studio Code, Notepad++"
+ ],
+ [
+  "ini",
+  "Initialization file",
+  "Yapılandırma",
+  "Bölüm ve anahtar/değer biçimli klasik Windows ayar dosyası.",
+  "Not Defteri, Notepad++"
+ ],
+ [
+  "cfg",
+  "Configuration file",
+  "Yapılandırma",
+  "Genel yapılandırma dosyası.",
+  "Not Defteri, Notepad++"
+ ],
+ [
+  "conf",
+  "Configuration file",
+  "Yapılandırma",
+  "Genel yapılandırma dosyası. Unix'te yaygındır.",
+  "Not Defteri, nano, Notepad++"
+ ],
+ [
+  "config",
+  "Configuration file",
+  "Yapılandırma",
+  "Yapılandırma dosyası. .NET uygulama ayarlarında XML içerir.",
+  "Not Defteri, Visual Studio"
+ ],
+ [
+  "properties",
+  "Properties file",
+  "Yapılandırma",
+  "Java özellik (anahtar=değer) dosyası.",
+  "Not Defteri, IntelliJ IDEA"
+ ],
+ [
+  "env",
+  "Environment variables file",
+  "Yapılandırma",
+  "Ortam değişkenlerini satır satır tanımlayan dosya. Gizli anahtarlar içerebilir.",
+  "Not Defteri, Visual Studio Code"
+ ],
+ [
+  "plist",
+  "Property List",
+  "Yapılandırma",
+  "Apple'ın özellik listesi dosyası.",
+  "Xcode, plutil, Not Defteri"
+ ],
+ [
+  "db",
+  "Database",
+  "Veritabanı",
+  "Genel veritabanı dosyası. Windows Thumbs.db küçük resim önbelleği olabilir.",
+  "DB Browser for SQLite, DBeaver, program tarafından belirlenir"
+ ],
+ [
+  "sqlite",
+  "SQLite database",
+  "Veritabanı",
+  "SQLite veritabanı dosyası.",
+  "DB Browser for SQLite, DBeaver, sqlite3"
+ ],
+ [
+  "sqlite3",
+  "SQLite 3 database",
+  "Veritabanı",
+  "SQLite 3 veritabanı dosyası.",
+  "DB Browser for SQLite, DBeaver, sqlite3"
+ ],
+ [
+  "db3",
+  "SQLite 3 database",
+  "Veritabanı",
+  "SQLite 3 veritabanı dosyası.",
+  "DB Browser for SQLite, DBeaver"
+ ],
+ [
+  "dbf",
+  "Database File (dBase)",
+  "Veritabanı",
+  "dBase veritabanı biçimi. Hâlâ GIS ve eski uygulamalarda görülür.",
+  "LibreOffice Calc, Microsoft Excel, DBF Viewer, QGIS"
+ ],
+ [
+  "ldf",
+  "Log Database File (SQL Server)",
+  "Veritabanı",
+  "SQL Server işlem günlüğü.",
+  "SQL Server"
+ ],
+ [
+  "frm",
+  "Form (also MySQL table definition)",
+  "Veritabanı",
+  "Visual Basic formu ya da MySQL tablo tanımı.",
+  "Visual Basic 6; MySQL"
+ ],
+ [
+  "parquet",
+  "Apache Parquet",
+  "Veri",
+  "Sütun tabanlı verimli büyük veri saklama biçimi.",
+  "Python/pandas, Apache Spark, DuckDB, Tad"
+ ],
+ [
+  "avro",
+  "Apache Avro",
+  "Veri",
+  "Şema tabanlı veri serileştirme biçimi.",
+  "Apache Spark, Kafka, Avro Tools"
+ ],
+ [
+  "orc",
+  "Optimized Row Columnar",
+  "Veri",
+  "Hadoop ve Hive için sütunlu veri biçimi.",
+  "Apache Spark, Hive"
+ ],
+ [
+  "hdf5",
+  "Hierarchical Data Format version 5",
+  "Veri",
+  "Büyük bilimsel veri kümeleri için hiyerarşik biçim.",
+  "HDFView, Python (h5py), MATLAB"
+ ],
+ [
+  "h5",
+  "Hierarchical Data Format 5 (also Keras model)",
+  "Veri",
+  "HDF5 verisi. Eski Keras model dosyalarında da kullanılır.",
+  "HDFView, Python (h5py), TensorFlow"
+ ],
+ [
+  "mat",
+  "MATLAB data (MAT-file)",
+  "Veri",
+  "MATLAB değişken veri dosyası.",
+  "MATLAB, GNU Octave, Python (scipy)"
+ ],
+ [
+  "sav",
+  "SPSS Statistics data (also Save)",
+  "Veri",
+  "SPSS veri dosyası. Oyunlarda kayıt dosyası olarak da kullanılır.",
+  "IBM SPSS, PSPP, R, oyunun kendisi"
+ ],
+ [
+  "dta",
+  "Data file (Stata)",
+  "Veri",
+  "Stata veri dosyası.",
+  "Stata, R, Python (pandas)"
+ ],
+ [
+  "rdata",
+  "R Data",
+  "Veri",
+  "R çalışma alanının kayıtlı hali.",
+  "R, RStudio"
+ ],
+ [
+  "rds",
+  "R Data Serialization",
+  "Veri",
+  "R'nin tek nesne serileştirme dosyası.",
+  "R, RStudio"
+ ],
+ [
+  "npy",
+  "NumPy array file",
+  "Veri",
+  "NumPy dizisini ikili olarak saklayan dosya.",
+  "Python (numpy)"
+ ],
+ [
+  "npz",
+  "NumPy zipped archive",
+  "Veri",
+  "Birden çok NumPy dizisini sıkıştırılmış saklayan dosya.",
+  "Python (numpy)"
+ ],
+ [
+  "pkl",
+  "Pickle (Python serialization)",
+  "Veri",
+  "Python nesnelerini saklayan serileştirme. Güvenmediğiniz pkl dosyalarını açmayın.",
+  "Python"
+ ],
+ [
+  "bson",
+  "Binary JSON",
+  "Veri",
+  "MongoDB'nin ikili JSON biçimi.",
+  "MongoDB araçları, Python (bson)"
+ ],
+ [
+  "msgpack",
+  "MessagePack",
+  "Veri",
+  "Kompakt ikili veri serileştirme biçimi.",
+  "MessagePack kitaplıkları"
+ ],
+ [
+  "dat",
+  "Data file",
+  "Veri",
+  "Genel veri dosyası. İçeriği programa bağlıdır. E-postada winmail.dat olarak da gelir (Outlook TNEF).",
+  "Üreten program, Not Defteri (içeriği metin ise), Winmail Opener (winmail.dat için)"
+ ],
+ [
+  "onnx",
+  "Open Neural Network Exchange",
+  "Yapay zekâ",
+  "Makine öğrenmesi modelleri için açık değişim biçimi.",
+  "ONNX Runtime, Netron"
+ ],
+ [
+  "pt",
+  "PyTorch model file",
+  "Yapay zekâ",
+  "PyTorch'un model ya da ağırlık dosyası.",
+  "PyTorch, Netron"
+ ],
+ [
+  "pth",
+  "PyTorch model weights",
+  "Yapay zekâ",
+  "PyTorch model ağırlıkları dosyası.",
+  "PyTorch"
+ ],
+ [
+  "ckpt",
+  "Checkpoint",
+  "Yapay zekâ",
+  "Model eğitiminin kayıt noktası.",
+  "TensorFlow, PyTorch"
+ ],
+ [
+  "safetensors",
+  "Safetensors",
+  "Yapay zekâ",
+  "Güvenli tensör ağırlık saklama biçimi.",
+  "Hugging Face, PyTorch"
+ ],
+ [
+  "gguf",
+  "GPT-Generated Unified Format",
+  "Yapay zekâ",
+  "Yerel dil modellerini çalıştırmak için llama.cpp'nin model biçimi.",
+  "llama.cpp, LM Studio, Ollama"
+ ],
+ [
+  "tflite",
+  "TensorFlow Lite",
+  "Yapay zekâ",
+  "Mobil cihazlar için TensorFlow modeli.",
+  "TensorFlow Lite, Netron"
+ ],
+ [
+  "pb",
+  "Protocol Buffers binary (also TensorFlow model)",
+  "Yapay zekâ",
+  "Protocol Buffers ikili dosyası. TensorFlow modelleri de bu uzantıyı kullanır.",
+  "TensorFlow, protoc"
+ ],
+ [
+  "rom",
+  "Read-Only Memory image",
+  "Oyun",
+  "Oyun kartuşunun ya da çipinin kopyası.",
+  "Emülatörler (RetroArch, Mesen, mGBA vb.)"
+ ],
+ [
+  "nes",
+  "Nintendo Entertainment System ROM",
+  "Oyun",
+  "NES oyun kartuşu görüntüsü.",
+  "Mesen, FCEUX, RetroArch"
+ ],
+ [
+  "sfc",
+  "Super Famicom ROM",
+  "Oyun",
+  "Super Nintendo oyun kartuşu görüntüsü.",
+  "bsnes, Snes9x, RetroArch"
+ ],
+ [
+  "smc",
+  "Super Magicom ROM",
+  "Oyun",
+  "Super Nintendo oyun kartuşu görüntüsü.",
+  "bsnes, Snes9x, RetroArch"
+ ],
+ [
+  "gb",
+  "Game Boy ROM",
+  "Oyun",
+  "Game Boy oyun kartuşu görüntüsü.",
+  "mGBA, BGB, RetroArch"
+ ],
+ [
+  "gbc",
+  "Game Boy Color ROM",
+  "Oyun",
+  "Game Boy Color oyun kartuşu görüntüsü.",
+  "mGBA, BGB, RetroArch"
+ ],
+ [
+  "gba",
+  "Game Boy Advance ROM",
+  "Oyun",
+  "Game Boy Advance oyun kartuşu görüntüsü.",
+  "mGBA, VisualBoyAdvance, RetroArch"
+ ],
+ [
+  "nds",
+  "Nintendo DS ROM",
+  "Oyun",
+  "Nintendo DS oyun kartuşu görüntüsü.",
+  "melonDS, DeSmuME, RetroArch"
+ ],
+ [
+  "n64",
+  "Nintendo 64 ROM",
+  "Oyun",
+  "Nintendo 64 oyun kartuşu görüntüsü.",
+  "Project64, Mupen64Plus, RetroArch"
+ ],
+ [
+  "wad",
+  "Where's All the Data? (Doom archive)",
+  "Oyun",
+  "Doom ve türevi oyunların veri arşivi. Wii'de ise kanal paketi.",
+  "GZDoom, Slade, Chocolate Doom"
+ ],
+ [
+  "bsp",
+  "Binary Space Partitioning map",
+  "Oyun",
+  "Quake/Source motoru oyun haritası.",
+  "Hammer Editor, GtkRadiant"
+ ],
+ [
+  "vpk",
+  "Valve Pak",
+  "Oyun",
+  "Valve oyunlarının kaynak arşivi.",
+  "GCFScape, VPK Edit"
+ ],
+ [
+  "unitypackage",
+  "Unity Package",
+  "Oyun",
+  "Unity varlık paketi.",
+  "Unity"
+ ],
+ [
+  "pgn",
+  "Portable Game Notation",
+  "Oyun",
+  "Satranç oyunlarının metin tabanlı kayıt biçimi.",
+  "Lichess, Chess.com, ChessBase, Arena, Scid"
+ ],
+ [
+  "sgf",
+  "Smart Game Format",
+  "Oyun",
+  "Go gibi masa oyunlarının oyun kayıt biçimi.",
+  "Sabaki, CGoban, Lizzie"
+ ],
+ [
+  "jss",
+  "JAWS Script Source",
+  "Erişilebilirlik",
+  "JAWS ekran okuyucusu için yazılmış betik kaynak dosyası.",
+  "JAWS Script Manager, Not Defteri"
+ ],
+ [
+  "jsb",
+  "JAWS Script Binary",
+  "Erişilebilirlik",
+  "JAWS betiğinin derlenmiş hali.",
+  "JAWS"
+ ],
+ [
+  "jsd",
+  "JAWS Script Documentation",
+  "Erişilebilirlik",
+  "JAWS betiği işlev açıklamaları dosyası.",
+  "JAWS Script Manager"
+ ],
+ [
+  "jkm",
+  "JAWS Key Map",
+  "Erişilebilirlik",
+  "JAWS klavye kısayol eşleme dosyası.",
+  "JAWS, Not Defteri"
+ ],
+ [
+  "jcf",
+  "JAWS Configuration File",
+  "Erişilebilirlik",
+  "JAWS yapılandırma ayar dosyası.",
+  "JAWS Ayar Merkezi, Not Defteri"
+ ],
+ [
+  "nvda-addon",
+  "NVDA Add-on",
+  "Erişilebilirlik",
+  "NVDA ekran okuyucusunun eklenti paketi. Aslında ZIP'tir.",
+  "NVDA (çift tıklayarak kurulur), 7-Zip"
+ ],
+ [
+  "dic",
+  "Dictionary",
+  "Sözlük",
+  "Yazım denetimi ya da çeviri programı sözlük dosyası.",
+  "Hunspell, LibreOffice, Not Defteri"
+ ],
+ [
+  "aff",
+  "Affix file (Hunspell)",
+  "Sözlük",
+  "Hunspell dil kuralları (ek) dosyası.",
+  "Hunspell, Not Defteri"
+ ],
+ [
+  "opf",
+  "Open Packaging Format (EPUB package)",
+  "E-kitap",
+  "EPUB paketinin içindeki dosya listesi ve üstveri tanımı.",
+  "Calibre, Not Defteri"
+ ],
+ [
+  "ncx",
+  "Navigation Control file for XML",
+  "E-kitap",
+  "EPUB içindeki gezinme ve içindekiler dosyası.",
+  "Calibre, Not Defteri"
+ ],
+ [
+  "smil",
+  "Synchronized Multimedia Integration Language",
+  "Medya",
+  "Ses ve metni eşleştiren, erişilebilir sesli kitaplarda kullanılan XML biçimi.",
+  "Thorium Reader, Dolphin EasyReader"
+ ],
+ [
+  "jnlp",
+  "Java Network Launching Protocol",
+  "Web",
+  "Java Web Start ile uygulama başlatan dosya.",
+  "OpenWebStart, Java Web Start (eski)"
+ ],
+ [
+  "lit",
+  "Microsoft Reader Literature",
+  "E-kitap",
+  "Microsoft Reader'ın eski e-kitap biçimi.",
+  "Calibre"
+ ],
+ [
+  "tib",
+  "True Image Backup (Acronis)",
+  "Yedek",
+  "Acronis True Image yedek dosyası.",
+  "Acronis True Image"
+ ],
+ [
+  "bkf",
+  "Backup File (Windows NT Backup)",
+  "Yedek",
+  "Eski Windows NT Backup yedeği.",
+  "Windows NT Backup Restore Utility, 7-Zip (sınırlı)"
+ ],
+ [
+  "gho",
+  "Ghost image (Norton Ghost)",
+  "Yedek",
+  "Norton Ghost disk yedeği.",
+  "Symantec Ghost"
+ ],
+ [
+  "ds_store",
+  "Desktop Services Store",
+  "Sistem",
+  "macOS Finder klasör görünüm bilgisi. Zararsızdır.",
+  "Gerekmez, silinebilir"
+ ]
+]

@@ -1,0 +1,64 @@
+3B|3D|3D
+3B model|3D model|Modelo 3D
+Altyazı|Subtitles|Subtítulos
+Arşiv|Archive|Archivo comprimido
+Ağ|Network|Red
+Belge|Document|Documento
+Betik|Script|Script
+Braille|Braille|Braille
+CAD|CAD|CAD
+Derleme|Build file|Compilación
+Disk görüntüsü|Disk image|Imagen de disco
+Dosya biçimi|File format|Formato de archivo
+E-kitap|E-book|Libro electrónico
+E-posta|Email|Correo electrónico
+Elektronik belge|Electronic document|Documento electrónico
+Erişilebilirlik|Accessibility|Accesibilidad
+Geçici|Temporary file|Archivo temporal
+Görsel|Image|Imagen
+Güvenlik|Security|Seguridad
+Harita|Map|Mapa
+Kaynak kod|Source code|Código fuente
+Kişi|Contact|Contacto
+Kurulum|Installer|Instalador
+Medya|Media|Multimedia
+Metin|Text|Texto
+Müzik|Music|Música
+Müzik eklentisi|Music plug-in|Complemento musical
+Müzik paketi|Music pack|Paquete musical
+Müzik projesi|Music project|Proyecto musical
+Nota|Sheet music|Partitura
+Oyun|Game|Juego
+Paket|Package|Paquete
+Programlama dili|Programming language|Lenguaje de programación
+Proje|Project|Proyecto
+Resim|Image|Imagen
+Ritim|Rhythm|Ritmo
+Sanal enstrüman|Virtual instrument|Instrumento virtual
+Sanal makine|Virtual machine|Máquina virtual
+Ses|Audio|Audio
+Ses analizi|Audio analysis|Análisis de audio
+Ses projesi|Audio project|Proyecto de audio
+Sistem|System|Sistema
+Sunum|Presentation|Presentación
+Sözlük|Dictionary|Diccionario
+Tablo|Spreadsheet|Hoja de cálculo
+Takvim|Calendar|Calendario
+Tasarım|Design|Diseño
+Tema|Theme|Tema
+Veri|Data|Datos
+Veritabanı|Database|Base de datos
+Video|Video|Vídeo
+Web|Web|Web
+Yapay zekâ|Artificial intelligence|Inteligencia artificial
+Yapılandırma|Configuration|Configuración
+Yardım|Help|Ayuda
+Yazı tipi|Font|Fuente
+Yedek|Backup|Copia de seguridad
+Yerelleştirme|Localization|Localización
+Çalma listesi|Playlist|Lista de reproducción
+Çalıştırılabilir|Executable|Ejecutable
+Çizgi roman|Comic book|Cómic
+Çizim|Drawing|Dibujo
+İkili|Binary|Binario
+İşaretleme dili|Markup language|Lenguaje de marcado

@@ -1,0 +1,556 @@
+[
+ {
+  "extension": "qoi",
+  "translations": {
+   "af": [
+    [
+     "Quite OK Image",
+     "Beeld",
+     "QOI — Hierdie formaat kompressie beelde sonder om enige pixel data te verloor.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "am": [
+    [
+     "Quite OK Image",
+     "ምስል",
+     "QOI — ይህ ቅርጸት ምስሎችን ያጭድዳል ምንም የፒክስል መረጃ ሳይጠፋ።",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "an": [
+    [
+     "Quite OK Image",
+     "Imachen",
+     "Imachen comprimida sin perder datos.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ar": [
+    [
+     "Quite OK Image",
+     "الصورة",
+     "QOI — هذا النموذج يضغط الصور دون فقدان أي بيانات بكسل.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "bg": [
+    [
+     "Quite OK Image",
+     "Изображение",
+     "QOI — Този формат компресира изображенията, без да губи никакви данни за пикселите.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "bs": [
+    [
+     "Quite OK Image",
+     "Slika",
+     "QOI — Ovaj format komprimiše slike bez gubitka podataka o pikseli.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ca": [
+    [
+     "Quite OK Image",
+     "Imatge",
+     "QOI — Aquest format comprimeix imatges sense perdre cap dades de píxels.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ckb": [
+    [
+     "Quite OK Image",
+     "وێنەی",
+     "QOI — ئەم فۆرماتە وێنەکان کۆپڕ دەکات بەبێ ئەوەی هیچ داتایەکی پیکسل لەدەستبدات.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "cs": [
+    [
+     "Quite OK Image",
+     "Obraz",
+     "QOI — Tento formát komprimuje obrázky bez ztráty pixelových dat.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "da": [
+    [
+     "Quite OK Image",
+     "Billede",
+     "QOI — Dette format komprimerer billeder uden at miste pixeldata.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "de": [
+    [
+     "Quite OK Image",
+     "Bild",
+     "QOI — Dieses Format komprimiert Bilder, ohne dass Pixeldaten verloren gehen.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "el": [
+    [
+     "Quite OK Image",
+     "Εικόνα",
+     "QOI — Αυτή η μορφή συμπιέζει εικόνες χωρίς να χάνει κανένα pixel data.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "en": [
+    [
+     "Quite OK Image",
+     "Image",
+     "An image stored using Quite OK Image lossless compression.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "es": [
+    [
+     "Quite OK Image",
+     "Imagen",
+     "Imagen comprimida sin pérdida mediante el formato Quite OK Image.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "fa": [
+    [
+     "Quite OK Image",
+     "تصویر",
+     "QOI — این فرمت تصاویر را بدون از دست دادن هیچ داده پیکسل فشرده می کند.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "fi": [
+    [
+     "Quite OK Image",
+     "Kuva",
+     "QOI — Tämä muoto purkaa kuvia pixel-tiedot menettämättä.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "fr": [
+    [
+     "Quite OK Image",
+     "L'image",
+     "QOI — Ce format comprime les images sans perdre de données de pixels.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ga": [
+    [
+     "Quite OK Image",
+     "Dealbh",
+     "QOI — Tá an cruth seo a chomhchruinniú íomhánna gan aon sonraí pícealla a chailleadh.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "gl": [
+    [
+     "Quite OK Image",
+     "Imaxe",
+     "QOI — Este formato comprime imaxes sen perder ningún pixel.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "he": [
+    [
+     "Quite OK Image",
+     "תמונה",
+     "QOI — פורמט זה מצמצם תמונות מבלי לאבד נתונים פיקסל.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "hi": [
+    [
+     "Quite OK Image",
+     "छवि",
+     "QOI — यह प्रारूप पिक्सेल डेटा खोए बिना छवियों को संपीड़ित करता है।",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "hr": [
+    [
+     "Quite OK Image",
+     "Slika",
+     "QOI — Ovaj format komprimiše slike bez gubitka podataka o pikselima.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "hu": [
+    [
+     "Quite OK Image",
+     "Kép",
+     "QOI — Ez a formátum képet nyomtat, anélkül, hogy bármilyen piksel adatot veszítene el.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "id": [
+    [
+     "Quite OK Image",
+     "Gambar",
+     "QOI — Format ini mengkompres gambar tanpa kehilangan data piksel.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "is": [
+    [
+     "Quite OK Image",
+     "Mynd",
+     "QOI — Þessi sniði þrengir myndir án þess að missa pixeldata.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "it": [
+    [
+     "Quite OK Image",
+     "Immagine",
+     "QOI — Questo formato compressa le immagini senza perdere dati di pixel.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ja": [
+    [
+     "Quite OK Image",
+     "画像",
+     "QOI — この形式はピクセルデータをなくして画像を圧縮します",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ka": [
+    [
+     "Quite OK Image",
+     "სურათი",
+     "QOI — ამ ფორმატში სურათები შეკუმშულია, არ დაკარგავს პიქსელის მონაცემებს.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "km": [
+    [
+     "Quite OK Image",
+     "រូបភាព",
+     "QOI — រូបភាពនេះត្រូវបានបង្កើនដោយមិនបាត់បង់ទិន្នន័យ pixel",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "kmr": [
+    [
+     "Quite OK Image",
+     "Wêneyê",
+     "QOI — Ev format wêneyên bêyî ku tu daneyên pikselê winda bike.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "kn": [
+    [
+     "Quite OK Image",
+     "ಚಿತ್ರ",
+     "QOI — ಈ ಸ್ವರೂಪವು ಯಾವುದೇ ಪಿಕ್ಸೆಲ್ ಡೇಟಾವನ್ನು ಕಳೆದುಕೊಳ್ಳದೆ ಚಿತ್ರಗಳನ್ನು ಸಂಕುಚಿತಗೊಳಿಸುತ್ತದೆ.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ko": [
+    [
+     "Quite OK Image",
+     "이미지",
+     "QOI — 이 형식은 픽셀 데이터를 잃지 않고 이미지를 압축합니다.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ky": [
+    [
+     "Quite OK Image",
+     "Сүрөт",
+     "QOI — Бул формат сүрөттөрдү эч кандай пикселдик маалыматтарды жоготпой кысуйт.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "lt": [
+    [
+     "Quite OK Image",
+     "Atvaizdas",
+     "QOI — Šis formatas supjaustina vaizdus, netekdamas jokių pikselių duomenų.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "mk": [
+    [
+     "Quite OK Image",
+     "Фотографија",
+     "QOI — Овој формат ги компресира сликите без губење на никакви податоци за пикселите.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "mn": [
+    [
+     "Quite OK Image",
+     "Зураг",
+     "QOI — Энэ хэлбэр нь зургийг ямар ч пикселийн өгөгдлийг алдахгүйгээр цогцоож байна.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "my": [
+    [
+     "Quite OK Image",
+     "ဓာတ်ပုံ",
+     "QOI — ဒီပုံစံက pixel ဒေတာတွေ မဆုံးရှုံးဘဲ ပုံတွေကို ဖိနှိပ်တယ်။",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "nb": [
+    [
+     "Quite OK Image",
+     "Bildet",
+     "QOI — Dette formatet komprimerer bilder uten å miste noen pikseldata.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ne": [
+    [
+     "Quite OK Image",
+     "चित्र",
+     "QOI — यो ढाँचाले कुनै पिक्सेल डाटा गुमाए बिना छविहरू संकुचित गर्दछ।",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "nl": [
+    [
+     "Quite OK Image",
+     "Afbeelding",
+     "QOI — Dit formaat comprimeert afbeeldingen zonder dat pixelgegevens verloren gaan.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "nn": [
+    [
+     "Quite OK Image",
+     "Bild",
+     "QOI — Dette formatet komprimerer bilete utan å tape pixeldata.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "pa": [
+    [
+     "Quite OK Image",
+     "ਚਿੱਤਰ",
+     "QOI — ਇਹ ਫਾਰਮੈਟ ਪਿਕਸਲ ਡਾਟਾ ਗੁਆਉਣ ਬਿਨਾ ਚਿੱਤਰ ਨੂੰ ਸੰਕੁਚਿਤ ਕਰਦਾ ਹੈ.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "pl": [
+    [
+     "Quite OK Image",
+     "Obraz",
+     "QOI — Ten format kompresuje obrazy bez utraty żadnych danych pikseli.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "pt": [
+    [
+     "Quite OK Image",
+     "Imagem",
+     "QOI — Este formato comprime imagens sem perder nenhum pixel.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "pt_BR": [
+    [
+     "Quite OK Image",
+     "Imagem",
+     "QOI — Este formato comprime imagens sem perder nenhum pixel.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ro": [
+    [
+     "Quite OK Image",
+     "Imaginea",
+     "QOI — Acest format comprimează imaginile fără a pierde nici un pixel.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ru": [
+    [
+     "Quite OK Image",
+     "Изображение",
+     "QOI — Этот формат сжимает изображения без потери пиксельных данных.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "sk": [
+    [
+     "Quite OK Image",
+     "Obrázok",
+     "QOI — Tento formát komprimuje obrázky bez straty pixelových údajov.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "sl": [
+    [
+     "Quite OK Image",
+     "Slika",
+     "QOI — Ta format stiska slike brez izgube podatkov o pikselih.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "so": [
+    [
+     "Quite OK Image",
+     "Sawirka",
+     "QOI — Qaabkani wuxuu ku dhufanayaa sawirada iyada oo aan la lumin xogta pixel.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "sq": [
+    [
+     "Quite OK Image",
+     "Fotografia",
+     "QOI — Ky format shkopon imazhet pa humbur asnjë të dhëna pikseli.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "sr": [
+    [
+     "Quite OK Image",
+     "Изображение",
+     "QOI — Овај формат компресира слике без губитка пикселних података.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "sv": [
+    [
+     "Quite OK Image",
+     "Bilder",
+     "QOI — Detta format komprimerar bilder utan att förlora pixeldata.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ta": [
+    [
+     "Quite OK Image",
+     "காட்சி",
+     "QOI — இந்த வடிவம் எந்த பிக்சல் தரவையும் இழக்காமல் படங்களை சுருக்கவும்.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "th": [
+    [
+     "Quite OK Image",
+     "รูปภาพ",
+     "QOI — รูปแบบนี้สับภาพโดยไม่ต้องเสียข้อมูลพิกเซล",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "tr": [
+    [
+     "Quite OK Image",
+     "Resim",
+     "Görüntüyü piksel bilgisi kaybetmeden sıkıştıran QOI resim biçimi.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "uk": [
+    [
+     "Quite OK Image",
+     "Фотографія",
+     "QOI — Цей формат стискає зображення без втрати піксельних даних.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "ur": [
+    [
+     "Quite OK Image",
+     "تصویر",
+     "QOI — اس فارمیٹ میں تصاویر کو بغیر کسی پکسل ڈیٹا کے کھونے کے کمپریس کیا جاتا ہے.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "vi": [
+    [
+     "Quite OK Image",
+     "Hình ảnh",
+     "QOI — định dạng này nén hình ảnh mà không mất bất kỳ dữ liệu pixel nào.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "zh_CN": [
+    [
+     "Quite OK Image",
+     "图片",
+     "QOI — 通过此格式将图像压缩,而不会丢失任何像素数据.",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ],
+   "zh_TW": [
+    [
+     "Quite OK Image",
+     "圖像",
+     "QOI — 這種格式將圖像壓縮,",
+     "QOI reference decoder",
+     "QOI"
+    ]
+   ]
+  }
+ }
+]

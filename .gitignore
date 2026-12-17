@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.dpapi
+.env
+*.nvda-addon
+.test/
+profile/
+AylikTarama/*.zip
+!AylikTarama/review.zip

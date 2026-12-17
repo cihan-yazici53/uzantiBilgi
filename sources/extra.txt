@@ -1,0 +1,42 @@
+bbz|BrailleBlaster archive|Erişilebilirlik|Kabartma yazı belgesini düzenlemeye devam etmek için kullanılan arşiv.|BrailleBlaster
+brl|Braille text|Erişilebilirlik|Braille karakterleriyle hazırlanmış metin. Gösterim kullanılan koda göre değişebilir.|BrailleBlaster
+mscz|Compressed MuseScore score|Nota|Notaları ve ilgili kaynakları sıkıştırılmış bir projede saklar.|MuseScore Studio
+mscx|Uncompressed MuseScore score|Nota|MuseScore notasının sıkıştırılmamış XML gösterimidir.|MuseScore Studio
+mxl|Compressed MusicXML|Nota|Nota yazım programları arasında partisyon aktarımı için sıkıştırılmış MusicXML dosyası.|MuseScore Studio, Dorico
+musicxml|MusicXML score|Nota|Partisyonu, ölçüleri ve nota sürelerini XML ile ifade eder.|MuseScore Studio, Dorico
+sfz|SFZ instrument definition|Sanal enstrüman|Ses örneklerinin hangi nota ve tuş şiddetinde çalınacağını tanımlar. Örnek dosyalar ayrıca gerekebilir.|sfizz, Plogue sforzando
+sf3|Compressed SoundFont|Sanal enstrüman|Sıkıştırılmış örnekler içeren ses bankasıdır.|MuseScore Studio
+aup3|Audacity project|Ses projesi|Ses parçalarını ve proje düzenini tek dosyada saklar. Dinleme kopyası için ses olarak dışa aktarın.|Audacity 3 ve sonrası
+aup|Legacy Audacity project|Ses projesi|Eski Audacity projesi. Aynı adlı alt çizgi data klasörü de gerekir.|Audacity
+s3m|Scream Tracker 3 module|Müzik|Nota kalıplarıyla örnek sesleri veya FM çalgılarını birleştirir.|OpenMPT
+xm|FastTracker II extended module|Müzik|Kanallı müzik düzenini ve enstrüman örneklerini saklar.|OpenMPT
+it|Impulse Tracker module|Müzik|Örnek sesler ve çalma komutları içeren müzik modülü.|OpenMPT
+mptm|OpenMPT module|Müzik|OpenMPT'ye özgü gelişmiş düzenleme özelliklerini korur.|OpenMPT
+itp|Impulse Tracker project|Müzik|Enstrümanları dış dosyalarda tutan eski OpenMPT proje biçimi.|OpenMPT
+mtm|MultiTracker module|Müzik|MultiTracker ile kaydedilen çok kanallı müzik düzeni.|OpenMPT
+med|OctaMED module|Müzik|Amiga kökenli OctaMED müzik düzeni.|OpenMPT
+azw4|Kindle Print Replica|E-kitap|Basılı sayfa düzenini koruyan Kindle kitabı. Korumalı içerik için yetkili okuyucu gerekir.|Kindle, korumasız dosyalarda calibre
+kepub|Kobo EPUB|E-kitap|Kobo okuyucular için uyarlanmış EPUB kitabı.|Kobo, calibre
+htmlz|Zipped HTML book|E-kitap|HTML metni ile resimleri tek pakette tutar.|calibre
+txtz|Zipped text book|E-kitap|Metin tabanlı e-kitap arşivi.|calibre
+cb7|Comic book 7-Zip archive|Çizgi roman|Sayfa görsellerinin 7z arşivine konduğu çizgi roman.|calibre, 7-Zip
+fbz|Zipped FictionBook|E-kitap|Sıkıştırılmış FictionBook belgesi.|calibre
+lrf|Sony BroadBand eBook|E-kitap|Sony Reader için hazırlanmış elektronik kitap.|calibre
+pml|Palm Markup Language|E-kitap|Palm tabanlı kitapların metin ve biçimlendirme işaretleri.|calibre
+udf|UYAP document|Elektronik belge|Türkiye'de UYAP ortamında oluşturulan belge. Dosya adını değiştirmek belgeyi PDF'ye dönüştürmez.|UYAP Doküman Editörü
+usf|UYAP editor document|Elektronik belge|UYAP Editörünün desteklediği evrak biçimlerinden biri.|UYAP Doküman Editörü
+als|Ableton Live Set|Müzik projesi|Parça düzenini ve ayarlarını tutar. Ses örnekleri ayrıca gerekebilir.|Ableton Live
+alp|Ableton Live Pack|Müzik paketi|Proje veya ses kütüphanesi dağıtım paketi.|Ableton Live
+abl|Ableton Note Set|Müzik projesi|Mobil ortamda oluşturulan müzik taslağı.|Ableton Note
+ablbundle|Ableton Note project|Müzik paketi|Nota projesiyle birlikte örnek sesleri ve proje bilgilerini içerir.|Ableton Note
+adg|Ableton device group|Sanal enstrüman|Birden çok cihazın birlikte çalıştığı Rack ayarları.|Ableton Live
+agr|Ableton Groove|Ritim|Bir ritmin zamanlama ve vurgu yapısını diğer parçalara uygulamak için kullanılır.|Ableton Live
+adv|Ableton device preset|Ses|Tek bir cihazın hazır ayarları.|Ableton Live
+alc|Ableton Live Clip|Müzik|Kaydedilmiş bir Live klibi ve ayarları.|Ableton Live
+ams|Ableton meta sound|Ses|Operator için özel dalga biçimi.|Ableton Live
+amxd|Max for Live device|Müzik eklentisi|Max içinde tasarlanan çalgı veya efekt. Yalnızca güvenilir kaynaklardan yükleyin.|Max for Live
+asd|Ableton sample analysis|Ses analizi|Sesin kendisi yerine örneğin analiz bilgilerini saklar.|Ableton Live
+ask|Ableton skin|Tema|Live arayüzünün renk düzenini belirler.|Ableton Live
+flp|FL Studio project|Müzik projesi|Nota dizileri, efekt ve düzenleme bilgileri. Harici örnekler ve eklentiler gerekebilir.|FL Studio
+cpr|Cubase project|Müzik projesi|Cubase oturumunu saklar. İlgili ses klasörünü de koruyun.|Cubase
+npr|Nuendo project|Ses projesi|Ses prodüksiyonu için Nuendo oturum dosyası.|Nuendo
