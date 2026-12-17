@@ -13,9 +13,11 @@ jobs:
   review:
     if: github.repository == 'cihan-yazici53/uzantiBilgi' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
+    env:
+      TZ: Europe/Istanbul
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
       - name: Check dependencies
         run: |
           /usr/bin/python3 -c 'import yaml, cryptography' || (sudo apt-get update && sudo apt-get install -y python3-yaml python3-cryptography)
