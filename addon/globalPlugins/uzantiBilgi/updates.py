@@ -21,7 +21,7 @@ WEEK = 7 * 86400
 LIMIT = 32 * 1024 * 1024
 HEADER_LIMIT = 1024
 ONLINE = True
-HOST = "https://raw.githubusercontent.com/cihan-yazici53/uzantiBilgi/main/local-catalog/"
+HOST = "https://raw.githubusercontent.com/cihan-yazici53/uzantiBilgi/refs/heads/main/local-catalog/"
 ISSUES = "https://github.com/cihan-yazici53/uzantiBilgi/issues/new"
 
 def verify_header(header):
