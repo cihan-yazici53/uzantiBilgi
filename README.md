@@ -4,7 +4,7 @@ Look up an unfamiliar extension without opening the file or sending a query over
 
 ## Review and maintenance
 
-This repository contains the source for version 0.5.0 beta. Start with [the NVDA entry point](addon/globalPlugins/uzantiBilgi/__init__.py), [search](addon/globalPlugins/uzantiBilgi/lookup.py) and [signed update validation](addon/globalPlugins/uzantiBilgi/updates.py). Build from the repository root with Python 3.12 and `python build.py`. This runs the lookup tests before packaging. To check the signed sample, install cryptography and run `python test_updates.py`.
+This repository contains the source for version 1.0.0. Start with [the NVDA entry point](addon/globalPlugins/uzantiBilgi/__init__.py), [search](addon/globalPlugins/uzantiBilgi/lookup.py) and [signed update validation](addon/globalPlugins/uzantiBilgi/updates.py). Build from the repository root with Python 3.12 and `python build.py`. This runs the lookup tests before packaging. To check the signed sample, install cryptography and run `python test_updates.py`.
 
 [Monthly review](https://github.com/cihan-yazici53/uzantiBilgi/actions/workflows/catalog.yml) runs on the first of the month at 07:17 UTC. Run `python review.py` with PyYAML and cryptography to reproduce it. It checks the signed baseline, compares [mime-db](https://github.com/jshttp/mime-db) with [IANA](https://www.iana.org/assignments/media-types/), and reads [GitHub Linguist](https://github.com/github-linguist/linguist). It uses translated templates without an AI service. The review archive includes source license notices. Multiple meanings and changes require review. The workflow cannot sign or install updates.
 
@@ -16,7 +16,9 @@ Her ayın ilk günü Türkiye saatiyle 10.17 için planlanan taramanın [Türkç
 
 ## Getting started
 
-Install uzantiBilgi-0.5.0.nvda-addon and restart NVDA. Choose NVDA menu → Tools → File Extension Lookup → Search for an extension. Type mp3 and press Enter. Try udf to explore multiple meanings or tar.gz for a compound extension.
+Requires NVDA 2025.1 or later. Download [version 1.0.0](https://github.com/cihan-yazici53/uzantiBilgi/releases/download/v1.0.0/uzantiBilgi-1.0.0.nvda-addon).
+
+Install uzantiBilgi-1.0.0.nvda-addon and restart NVDA. Choose NVDA menu → Tools → File Extension Lookup → Search for an extension. Type mp3 and press Enter. Try udf to explore multiple meanings or tar.gz for a compound extension.
 
 No global gesture is assigned by default. Use Preferences → Input Gestures → File Extension Lookup → Open File Extension Lookup to assign your own. F1 opens help inside the dialog.
 
