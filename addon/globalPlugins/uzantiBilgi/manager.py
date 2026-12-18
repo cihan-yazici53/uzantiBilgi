@@ -110,7 +110,14 @@ class Manager:
         self.worker(lambda:self.store.save(weekly=enable))
 
     def confirm(self,key):
-        return gui.messageBox(self.labels[key],TITLE,wx.YES_NO|wx.NO_DEFAULT|wx.ICON_QUESTION)==wx.YES
+        # Only an explicit Yes authorizes network access or rollback.
+        gui.mainFrame.prePopup()
+        try:
+            style = wx.YES_NO | wx.NO_DEFAULT | wx.CANCEL | wx.ICON_QUESTION
+            with wx.MessageDialog(gui.mainFrame, self.labels[key], TITLE, style) as dialog:
+                return dialog.ShowModal() == wx.ID_YES
+        finally:
+            gui.mainFrame.postPopup()
 
     def info(self,event):
         s=self.store.state
